@@ -5,7 +5,7 @@
     <link>./</link>
     <description>Personalized papers, conferences and research opportunities, and graduate admissions.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:37:34 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:36:08 +0900</lastBuildDate>
     <item>
       <title>Stowers Research Scholars — international 지원 가능 postbac 연구 프로그램</title>
       <link>https://www.stowers.org/gradschool/research-scholars</link>
@@ -142,6 +142,24 @@
       <description>한국에서 직접 지원하는 사용자는 이번 cycle의 Utah Bioscience를 지원 목록에서 제외해야 한다. 단순 관심도 점수보다 eligibility exclusion을 우선 적용해야 하는 대표 사례다.</description>
     </item>
     <item>
+      <title>Janelia Visiting Scientist Program — non-US citizen 및 J-1 paperwork 지원</title>
+      <link>https://www.janelia.org/you-janelia/visiting-scientists</link>
+      <guid isPermaLink="false">janelia-visiting-scientist</guid>
+      <pubDate>Sat, 22 Aug 2026 12:00:00 +0000</pubDate>
+      <category>opportunities</category>
+      <category>us-opportunity, single-molecule, developmental-biology</category>
+      <description>advanced imaging, tool development, quantitative biology를 단기 또는 중기 공동연구로 경험할 수 있는 드문 경로다. 단순 인턴 공고보다 host scientist와 구체적 project proposal이 핵심이다.</description>
+    </item>
+    <item>
+      <title>Principles of locus-specific chromatin remodeling induced by therapeutic DNA integration.</title>
+      <link>https://europepmc.org/article/MED/43102937</link>
+      <guid isPermaLink="false">principles-of-locus-specific-chromatin-remodeling-induced-by-therapeut-1b0b90f2</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>3d-genome, epigenetics</category>
+      <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
+    </item>
+    <item>
       <title>A Framework for Identifying Determinants of Epigenomic State: Decoding Variable CTCF Occupancy and Contact Frequency</title>
       <link>https://doi.org/10.64898/2026.11.25.769053</link>
       <guid isPermaLink="false">a-framework-for-identifying-determinants-of-epigenomic-state-decoding-4e04a32a</guid>
@@ -160,13 +178,22 @@
       <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
     </item>
     <item>
-      <title>Janelia Visiting Scientist Program — non-US citizen 및 J-1 paperwork 지원</title>
-      <link>https://www.janelia.org/you-janelia/visiting-scientists</link>
-      <guid isPermaLink="false">janelia-visiting-scientist</guid>
-      <pubDate>Sat, 22 Aug 2026 12:00:00 +0000</pubDate>
-      <category>opportunities</category>
-      <category>us-opportunity, single-molecule, developmental-biology</category>
-      <description>advanced imaging, tool development, quantitative biology를 단기 또는 중기 공동연구로 경험할 수 있는 드문 경로다. 단순 인턴 공고보다 host scientist와 구체적 project proposal이 핵심이다.</description>
+      <title>Memory-window engineering: target specifications for duration, retention through division, and amplitude in immune epigenome editing</title>
+      <link>https://europepmc.org/</link>
+      <guid isPermaLink="false">memory-window-engineering-target-specifications-for-duration-retention-213bcb25</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>epigenetics, crispr-engineering</category>
+      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다.</description>
+    </item>
+    <item>
+      <title>Oral exposure to 6PPD-quinone compromises oocyte developmental competence and female fertility in mice.</title>
+      <link>https://europepmc.org/article/MED/43103730</link>
+      <guid isPermaLink="false">oral-exposure-to-6ppd-quinone-compromises-oocyte-developmental-compete-c3cb43a5</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>ivg-germline, developmental-biology</category>
+      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다.</description>
     </item>
     <item>
       <title>TET Proteins as Epigenetic Mediators of Genetic and Environmental Risk in Cardiovascular Disease</title>
@@ -187,33 +214,6 @@
       <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
     </item>
     <item>
-      <title>Transcriptional activation forms insulation boundaries through cohesin-independent decompaction and cohesin-dependent barrier formation</title>
-      <link>https://doi.org/10.64898/2026.11.24.768880</link>
-      <guid isPermaLink="false">transcriptional-activation-forms-insulation-boundaries-through-cohesin-3cd86f70</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>cohesin-ctcf, 3d-genome, single-molecule</category>
-      <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>PENR-1 is a nucleolar HMG-box protein needed for germline stem cell proliferation in C. elegans.</title>
-      <link>https://europepmc.org/article/MED/43100231</link>
-      <guid isPermaLink="false">penr-1-is-a-nucleolar-hmg-box-protein-needed-for-germline-stem-cell-pr-83b44f4c</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>ivg-germline, developmental-biology</category>
-      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다.</description>
-    </item>
-    <item>
-      <title>Premeiotic endoreplication as a meiotic rescue mechanism in hybrid teleosts: candidate molecular switches, polyploid engineering, and aquaculture applications</title>
-      <link>https://europepmc.org/</link>
-      <guid isPermaLink="false">premeiotic-endoreplication-as-a-meiotic-rescue-mechanism-in-hybrid-tel-213bcb25</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>ivg-germline, crispr-engineering</category>
-      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다.</description>
-    </item>
-    <item>
       <title>Oocyte-borne alterations in extraembryonic tissue DNA methylation of day 14 embryos: insights from an in vitro - in vivo bovine model.</title>
       <link>https://europepmc.org/article/MED/43083874</link>
       <guid isPermaLink="false">oocyte-borne-alterations-in-extraembryonic-tissue-dna-methylation-of-d-1d45c9ad</guid>
@@ -232,6 +232,15 @@
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
     </item>
     <item>
+      <title>Transcriptional activation forms insulation boundaries through cohesin-independent decompaction and cohesin-dependent barrier formation</title>
+      <link>https://doi.org/10.64898/2026.11.24.768880</link>
+      <guid isPermaLink="false">transcriptional-activation-forms-insulation-boundaries-through-cohesin-3cd86f70</guid>
+      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>cohesin-ctcf, 3d-genome, single-molecule</category>
+      <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
+    </item>
+    <item>
       <title>Buc2l Drives Higher-Order Germplasm Assembly in Zebrafish</title>
       <link>https://doi.org/10.64898/2026.11.20.767596</link>
       <guid isPermaLink="false">buc2l-drives-higher-order-germplasm-assembly-in-zebrafish-dbc5826a</guid>
@@ -239,24 +248,6 @@
       <category>papers</category>
       <category>ivg-germline, developmental-biology</category>
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다.</description>
-    </item>
-    <item>
-      <title>ZCWPW1 organizes telomeric architecture to drive meiotic chromosome movements.</title>
-      <link>https://europepmc.org/article/MED/43077491</link>
-      <guid isPermaLink="false">zcwpw1-organizes-telomeric-architecture-to-drive-meiotic-chromosome-mo-1c986d9a</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>ivg-germline, cohesin-ctcf</category>
-      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>CRISPR/Cas9-mediated functional screening identifies 14 testis-enriched genes dispensable for male fertility in mice.</title>
-      <link>https://europepmc.org/article/MED/43076869</link>
-      <guid isPermaLink="false">crispr-cas9-mediated-functional-screening-identifies-14-testis-enriche-29247425</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>crispr-engineering, ivg-germline</category>
-      <description>programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다. PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.</description>
     </item>
     <item>
       <title>A naïve genome reveals the evolutionary dependence of CTCF functions</title>
@@ -277,6 +268,24 @@
       <description>programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다. enhancer–promoter communication을 구조와 전사 활성의 관점에서 함께 해석할 수 있다.</description>
     </item>
     <item>
+      <title>Nanos remodels Drosophila germ granules into multiphase condensates for germ cell specification.</title>
+      <link>https://europepmc.org/article/MED/43102932</link>
+      <guid isPermaLink="false">nanos-remodels-drosophila-germ-granules-into-multiphase-condensates-fo-10a7e726</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>ivg-germline, single-molecule</category>
+      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다.</description>
+    </item>
+    <item>
+      <title>PENR-1 is a nucleolar HMG-box protein needed for germline stem cell proliferation in C. elegans.</title>
+      <link>https://europepmc.org/article/MED/43100231</link>
+      <guid isPermaLink="false">penr-1-is-a-nucleolar-hmg-box-protein-needed-for-germline-stem-cell-pr-83b44f4c</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>ivg-germline, developmental-biology</category>
+      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다.</description>
+    </item>
+    <item>
       <title>Epigenome Editing in Endodontics: Current Evidence and Translational Prospects.</title>
       <link>https://europepmc.org/article/MED/43099865</link>
       <guid isPermaLink="false">epigenome-editing-in-endodontics-current-evidence-and-translational-pr-a6848456</guid>
@@ -286,13 +295,13 @@
       <description>programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
     </item>
     <item>
-      <title>Latent developmental-arrest burden after cleavage-stage transfer: a counterfactual reanalysis of a published IVF cohort.</title>
-      <link>https://europepmc.org/article/MED/43083989</link>
-      <guid isPermaLink="false">latent-developmental-arrest-burden-after-cleavage-stage-transfer-a-cou-a075fd0c</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
+      <title>ZCWPW1 organizes telomeric architecture to drive meiotic chromosome movements.</title>
+      <link>https://europepmc.org/article/MED/43077491</link>
+      <guid isPermaLink="false">zcwpw1-organizes-telomeric-architecture-to-drive-meiotic-chromosome-mo-1c986d9a</guid>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
-      <category>developmental-biology, ivg-germline</category>
-      <description>초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다. PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.</description>
+      <category>ivg-germline, cohesin-ctcf</category>
+      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
     </item>
     <item>
       <title>NFYA regulates spermatogenesis through multifaceted chromatin interactions.</title>
@@ -304,13 +313,13 @@
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
     </item>
     <item>
-      <title>Single-molecule landscape of DNA replication pausing.</title>
-      <link>https://europepmc.org/article/MED/43078870</link>
-      <guid isPermaLink="false">single-molecule-landscape-of-dna-replication-pausing-d08cbff6</guid>
+      <title>CRISPR/Cas9-mediated functional screening identifies 14 testis-enriched genes dispensable for male fertility in mice.</title>
+      <link>https://europepmc.org/article/MED/43076869</link>
+      <guid isPermaLink="false">crispr-cas9-mediated-functional-screening-identifies-14-testis-enriche-29247425</guid>
       <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
-      <category>single-molecule, epigenetics</category>
-      <description>정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
+      <category>crispr-engineering, ivg-germline</category>
+      <description>programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다. PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.</description>
     </item>
     <item>
       <title>Pre-rRNA represses gene transcription in the XY body of male germ cells.</title>
@@ -322,49 +331,40 @@
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. nuclear mechanics와 chromatin organization 사이의 양방향 인과관계를 검토하는 데 유용하다.</description>
     </item>
     <item>
-      <title>Dosage compensation is regulated by segregated chromatin modules during development in Drosophila.</title>
-      <link>https://europepmc.org/article/MED/43058163</link>
-      <guid isPermaLink="false">dosage-compensation-is-regulated-by-segregated-chromatin-modules-durin-139b1a31</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>epigenetics, 3d-genome</category>
-      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>Mapping the Three-Dimensional Chromatin Structure of the Harpegnathos saltator Brain by Micro-C.</title>
-      <link>https://europepmc.org/article/MED/43057891</link>
-      <guid isPermaLink="false">mapping-the-three-dimensional-chromatin-structure-of-the-harpegnathos-d466136d</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>3d-genome, enhancer-promoter, epigenetics</category>
-      <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. enhancer–promoter communication을 구조와 전사 활성의 관점에서 함께 해석할 수 있다.</description>
-    </item>
-    <item>
-      <title>YAP1-induced super-enhancer rewiring mediates gene–environment-driven malignant reprogramming and metastatic ecosystem formation in head and neck cancer</title>
-      <link>https://doi.org/10.64898/2026.11.15.766730</link>
-      <guid isPermaLink="false">yap1-induced-super-enhancer-rewiring-mediates-gene-environment-driven-5424831e</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>epigenetics, enhancer-promoter, 3d-genome</category>
-      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. enhancer–promoter communication을 구조와 전사 활성의 관점에서 함께 해석할 수 있다.</description>
-    </item>
-    <item>
-      <title>Spatial and epigenetic programs underlie heterogeneous cellular senescence in the aging liver</title>
-      <link>https://doi.org/10.64898/2026.11.18.767706</link>
-      <guid isPermaLink="false">spatial-and-epigenetic-programs-underlie-heterogeneous-cellular-senesc-b489dad2</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>epigenetics, 3d-genome</category>
-      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>Tailoring a CRISPR-Cas-based epi-editor for decreased cytotoxicity and enzymatic specificity.</title>
-      <link>https://europepmc.org/article/MED/43085355</link>
-      <guid isPermaLink="false">tailoring-a-crispr-cas-based-epi-editor-for-decreased-cytotoxicity-and-ef63efe0</guid>
+      <title>Latent developmental-arrest burden after cleavage-stage transfer: a counterfactual reanalysis of a published IVF cohort.</title>
+      <link>https://europepmc.org/article/MED/43083989</link>
+      <guid isPermaLink="false">latent-developmental-arrest-burden-after-cleavage-stage-transfer-a-cou-a075fd0c</guid>
       <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
-      <category>crispr-engineering, epigenetics</category>
-      <description>programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
+      <category>developmental-biology, ivg-germline</category>
+      <description>초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다. PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.</description>
+    </item>
+    <item>
+      <title>DNA methylation-dependent CDX1 enrichment at PVT1 exon 9 associated promoter drives overexpression of PVT1 exon 9 in aggressive prostate cancer.</title>
+      <link>https://europepmc.org/article/MED/43079480</link>
+      <guid isPermaLink="false">dna-methylation-dependent-cdx1-enrichment-at-pvt1-exon-9-associated-pr-b8c05d91</guid>
+      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>epigenetics, crispr-engineering</category>
+      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다.</description>
+    </item>
+    <item>
+      <title>Single-molecule landscape of DNA replication pausing.</title>
+      <link>https://europepmc.org/article/MED/43078870</link>
+      <guid isPermaLink="false">single-molecule-landscape-of-dna-replication-pausing-d08cbff6</guid>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>single-molecule, epigenetics</category>
+      <description>정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
+    </item>
+    <item>
+      <title>The lncRNA hTAPAS within the epigenetic landscape of hTERT transcription and splicing.</title>
+      <link>https://europepmc.org/article/MED/43073778</link>
+      <guid isPermaLink="false">the-lncrna-htapas-within-the-epigenetic-landscape-of-htert-transcripti-b23f5445</guid>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>epigenetics, crispr-engineering</category>
+      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다.</description>
     </item>
   </channel>
 </rss>
