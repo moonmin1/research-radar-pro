@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T20:38:03+09:00",
+  "title": "Research Radar — 2026-12-01",
+  "itemIds": [
+    "stowers-research-scholars",
+    "stanford-biosciences-phd-2027",
+    "janelia-visiting-scientist",
+    "in-the-footsteps-of-transcription-factors-interpreting-non-coding-vari-710f061b",
+    "beyond-the-mammalian-nucleolus-a-comparative-perspective-on-nucleolar-f5ebbb15",
+    "epitadformer-a-transformer-based-model-for-high-resolution-tad-boundar-bd5a367f",
+    "mit-biology-phd-2027",
+    "non-coding-rnas-in-cardiac-development-molecular-mechanisms-and-signal-0b1eebc9"
+  ],
+  "counts": {
+    "total": 250,
+    "new72h": 22,
+    "papers": 235,
+    "opportunities": 10,
+    "graduate": 5,
+    "deadlines": 6
+  }
+}
