@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T20:38:03+09:00",
-  "title": "Research Radar — 2026-12-01",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T03:04:31+09:00",
+  "title": "Research Radar — 2026-12-03",
   "itemIds": [
     "stowers-research-scholars",
     "stanford-biosciences-phd-2027",
     "janelia-visiting-scientist",
-    "in-the-footsteps-of-transcription-factors-interpreting-non-coding-vari-710f061b",
-    "beyond-the-mammalian-nucleolus-a-comparative-perspective-on-nucleolar-f5ebbb15",
-    "epitadformer-a-transformer-based-model-for-high-resolution-tad-boundar-bd5a367f",
-    "mit-biology-phd-2027",
-    "non-coding-rnas-in-cardiac-development-molecular-mechanisms-and-signal-0b1eebc9"
+    "zbtb7a-and-zbtb7b-play-opposing-roles-to-rheostat-ctcf-mediated-chroma-d7134f8a",
+    "ticking-in-space-and-time-chromatin-dynamics-3d-genome-organization-an-e8cfb66c",
+    "engage-and-release-visits-to-transcriptional-clusters-enable-hyperacti-5a3b950e",
+    "nucleosome-organization-defines-promoter-architecture-but-does-not-dic-5b298082",
+    "regulation-of-eukaryotic-transcription-dynamics-1d0506e9"
   ],
   "counts": {
     "total": 250,
-    "new72h": 22,
-    "papers": 235,
-    "opportunities": 10,
+    "new72h": 33,
+    "papers": 237,
+    "opportunities": 8,
     "graduate": 5,
     "deadlines": 6
   }
