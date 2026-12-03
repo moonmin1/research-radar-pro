@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:04:31+09:00",
+  "generatedAt": "2026-12-04T07:01:46+09:00",
   "items": [
     {
       "id": "watch-error-stowers-scholars-2026-08-23",
@@ -2140,6 +2140,34 @@
       ],
       "section": "graduate",
       "detectedAt": "2026-12-03T03:05:16+09:00",
+      "reason": "Visible page content hash changed; editorial review required.",
+      "status": "needs-review"
+    },
+    {
+      "id": "watch-error-stowers-scholars-2026-12-04",
+      "pageId": "stowers-scholars",
+      "name": "Stowers Research Scholars",
+      "url": "https://www.stowers.org/gradschool/research-scholars",
+      "topics": [
+        "us-opportunity"
+      ],
+      "section": "opportunities",
+      "detectedAt": "2026-12-04T07:02:03+09:00",
+      "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
+      "status": "check-failed"
+    },
+    {
+      "id": "watch-stanford-biosciences-phd-2026-12-04",
+      "pageId": "stanford-biosciences-phd",
+      "name": "Stanford Biosciences Admissions",
+      "url": "https://biosciences.stanford.edu/how-to-apply/",
+      "topics": [
+        "us-opportunity",
+        "epigenetics",
+        "developmental-biology"
+      ],
+      "section": "graduate",
+      "detectedAt": "2026-12-04T07:02:05+09:00",
       "reason": "Visible page content hash changed; editorial review required.",
       "status": "needs-review"
     }

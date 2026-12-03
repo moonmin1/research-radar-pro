@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T03:04:31+09:00",
-  "title": "Research Radar — 2026-12-03",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T07:01:46+09:00",
+  "title": "Research Radar — 2026-12-04",
   "itemIds": [
     "stowers-research-scholars",
     "stanford-biosciences-phd-2027",
     "janelia-visiting-scientist",
     "zbtb7a-and-zbtb7b-play-opposing-roles-to-rheostat-ctcf-mediated-chroma-d7134f8a",
     "ticking-in-space-and-time-chromatin-dynamics-3d-genome-organization-an-e8cfb66c",
-    "engage-and-release-visits-to-transcriptional-clusters-enable-hyperacti-5a3b950e",
-    "nucleosome-organization-defines-promoter-architecture-but-does-not-dic-5b298082",
-    "regulation-of-eukaryotic-transcription-dynamics-1d0506e9"
+    "mapping-the-three-dimensional-chromatin-structure-of-the-harpegnathos-d466136d",
+    "genomic-imprinting-of-the-metabolic-regulator-gene-klf14-is-regulated-35895f5e",
+    "engage-and-release-visits-to-transcriptional-clusters-enable-hyperacti-5a3b950e"
   ],
   "counts": {
     "total": 250,
-    "new72h": 33,
+    "new72h": 31,
     "papers": 237,
     "opportunities": 8,
     "graduate": 5,
