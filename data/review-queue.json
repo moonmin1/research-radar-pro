@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:01:46+09:00",
+  "generatedAt": "2026-12-04T20:28:38+09:00",
   "items": [
     {
       "id": "watch-error-stowers-scholars-2026-08-23",
@@ -2152,7 +2152,7 @@
         "us-opportunity"
       ],
       "section": "opportunities",
-      "detectedAt": "2026-12-04T07:02:03+09:00",
+      "detectedAt": "2026-12-04T20:28:52+09:00",
       "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
       "status": "check-failed"
     },

@@ -1067,6 +1067,75 @@
       }
     },
     {
+      "id": "dehiertad-a-novel-algorithm-for-decoding-deeply-hierarchical-tads-usin-0cd6a3b6",
+      "title": "DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.",
+      "titleKo": "DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.",
+      "kind": "method",
+      "section": "papers",
+      "subsection": "method",
+      "topics": [
+        "3d-genome",
+        "cohesin-ctcf",
+        "epigenetics"
+      ],
+      "source": {
+        "name": "Europe PMC",
+        "type": "index",
+        "authority": 4,
+        "url": "https://europepmc.org/article/MED/43131195"
+      },
+      "publishedAt": "2026-12-03",
+      "deadlineAt": null,
+      "eventStart": null,
+      "eventEnd": null,
+      "location": null,
+      "url": "https://europepmc.org/article/MED/43131195",
+      "doi": "10.1371/journal.pgen.1012394",
+      "pmid": "43131195",
+      "authors": [
+        "Li Z",
+        "Ba T",
+        "Chai L",
+        "Gao J",
+        "Guo T",
+        "Zhuang Y",
+        "Liu J",
+        "Zuo Y",
+        "Zhang L."
+      ],
+      "summary": "Understanding the hierarchical organization of Topologically Associating Domains (TADs) is crucial for deciphering genome regulation. However, accurately resolving deeply nested TAD structures and elucidating the underlying regulatory mechanisms remain significant challenges. To address this, we present DeHierTAD, a robust algorithm that employs a hierarchical iterative strategy to decode complex TAD architectures and output TAD hierarchy from Hi-C contact matrices in a single run. Applying DeHierTAD to the human genome across six cell lines, we identified 21,811-24,210 TADs reaching up to 14 hierarchical levels. The biological fidelity of these boundaries was rigorously validated by distinct epigenetic signal enrichment, further revealing that CTCF dependency dynamically transitions across different hierarchical levels. Notably, DeHierT…",
+      "whyItMatters": "3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.",
+      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
+      "tags": [
+        "3d genome",
+        "three-dimensional genome",
+        "cohesin",
+        "ctcf",
+        "epigenetic",
+        "epigenome"
+      ],
+      "access": {
+        "openAccess": false,
+        "fullText": "index-metadata"
+      },
+      "eligibility": null,
+      "verification": {
+        "level": "automated-metadata",
+        "checkedAt": "2026-12-04",
+        "confidence": 0.7,
+        "note": "Machine-filtered metadata; editorial review pending."
+      },
+      "signals": {
+        "baseRelevance": 100,
+        "novelty": 88,
+        "actionability": 62,
+        "authority": 90
+      },
+      "featured": false,
+      "status": "new",
+      "ingestedBy": "europepmc"
+    },
+    {
       "id": "janelia-visiting-scientist",
       "title": "Janelia Visiting Scientist Program",
       "titleKo": "Janelia Visiting Scientist Program — non-US citizen 및 J-1 paperwork 지원",
@@ -1138,6 +1207,69 @@
       "subsection": "research-experience"
     },
     {
+      "id": "expanding-the-zebrafish-cre-toolbox-endothelial-drivers-germline-recom-ac0f553d",
+      "title": "Expanding the zebrafish Cre toolbox: Endothelial drivers, germline recombination, and integrating CRISPR for somatic mosaicism.",
+      "titleKo": "Expanding the zebrafish Cre toolbox: Endothelial drivers, germline recombination, and integrating CRISPR for somatic mosaicism.",
+      "kind": "method",
+      "section": "papers",
+      "subsection": "method",
+      "topics": [
+        "crispr-engineering",
+        "ivg-germline"
+      ],
+      "source": {
+        "name": "Europe PMC",
+        "type": "index",
+        "authority": 4,
+        "url": "https://europepmc.org/article/MED/43129955"
+      },
+      "publishedAt": "2026-12-03",
+      "deadlineAt": null,
+      "eventStart": null,
+      "eventEnd": null,
+      "location": null,
+      "url": "https://europepmc.org/article/MED/43129955",
+      "doi": "10.1242/dev.205871",
+      "pmid": "43129955",
+      "authors": [
+        "Shin M",
+        "Toles B",
+        "Kolb A",
+        "Al-Khamis D",
+        "Shih YH",
+        "Lawson ND."
+      ],
+      "summary": "Improved knock-in conditions now allow for generation of conditional alleles in zebrafish. In most cases, these alleles rely on Cre recombinase to induce cell- or stage-specific knockout. Despite the broad availability of cell-specific Cre driver lines in the zebrafish community, many remain poorly characterized. Here, we generated and characterized constitutive and inducible (CreERT2) driver lines with recombination activity in all endothelial cells, or only those lining arteries or veins and lymphatic vessels. Each line bears a single genomic insert with a linked fluorescent reporter and displays recombination activity throughout embryonic and early larval stages, with limited non-endothelial activity. We also find that CreERT2 driven by dab2 regulatory elements can induce recombination during female oocyte maturation providing a tool…",
+      "whyItMatters": "programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다. PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.",
+      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
+      "tags": [
+        "crispr",
+        "dcas9",
+        "in vitro gametogenesis",
+        "ivg"
+      ],
+      "access": {
+        "openAccess": false,
+        "fullText": "index-metadata"
+      },
+      "eligibility": null,
+      "verification": {
+        "level": "automated-metadata",
+        "checkedAt": "2026-12-04",
+        "confidence": 0.7,
+        "note": "Machine-filtered metadata; editorial review pending."
+      },
+      "signals": {
+        "baseRelevance": 100,
+        "novelty": 88,
+        "actionability": 62,
+        "authority": 90
+      },
+      "featured": false,
+      "status": "new",
+      "ingestedBy": "europepmc"
+    },
+    {
       "id": "zbtb7a-and-zbtb7b-play-opposing-roles-to-rheostat-ctcf-mediated-chroma-d7134f8a",
       "title": "ZBTB7A and ZBTB7B Play Opposing Roles to Rheostat CTCF-Mediated Chromatin Looping.",
       "titleKo": "ZBTB7A and ZBTB7B Play Opposing Roles to Rheostat CTCF-Mediated Chromatin Looping.",
@@ -1183,7 +1315,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1244,7 +1376,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1309,7 +1441,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1386,7 +1518,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1471,6 +1603,135 @@
       "ingestedBy": "europepmc"
     },
     {
+      "id": "hnrnpk-cooperates-with-hnrnpa2b1-to-regulate-alternative-splicing-duri-7a83f7da",
+      "title": "hnRNPK cooperates with hnRNPA2B1 to regulate alternative splicing during pachytene progression in male meiosis.",
+      "titleKo": "hnRNPK cooperates with hnRNPA2B1 to regulate alternative splicing during pachytene progression in male meiosis.",
+      "kind": "paper",
+      "section": "papers",
+      "subsection": "paper",
+      "topics": [
+        "ivg-germline",
+        "epigenetics"
+      ],
+      "source": {
+        "name": "Europe PMC",
+        "type": "index",
+        "authority": 4,
+        "url": "https://europepmc.org/article/MED/43131013"
+      },
+      "publishedAt": "2026-12-03",
+      "deadlineAt": null,
+      "eventStart": null,
+      "eventEnd": null,
+      "location": null,
+      "url": "https://europepmc.org/article/MED/43131013",
+      "doi": "10.1073/pnas.2617075123",
+      "pmid": "43131013",
+      "authors": [
+        "Yang S",
+        "Li Y",
+        "Liu K",
+        "Gao H",
+        "Fan Y",
+        "Yin L",
+        "Ye C",
+        "Gui Y",
+        "Wang X",
+        "Wang F",
+        "Yuan S."
+      ],
+      "summary": "Alternative splicing (AS) acts as a pervasive mechanism of gene regulation that is fundamental to mammalian spermatogenesis; however, its regulatory circuits during meiotic progression remain elusive. Here, using an inducible germ cell-specific knockout model, we uncover an important role for hnRNPK in regulating AS during pachytene progression. Inducible ablation of Hnrnpk in spermatocytes leads to extensive apoptosis at the pachytene stage of spermatogenesis, accompanied by severe defects in homologous recombination and chromosomal synapsis. Multi-omics profiling of mutant spermatocytes reveals widespread alterations, characterized by aberrant splicing events that preferentially affect genes crucial for DNA repair, synaptonemal complex assembly, and chromatin remodeling. Mechanistically, we found that hnRNPK could physically associate…",
+      "whyItMatters": "PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.",
+      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
+      "tags": [
+        "in vitro gametogenesis",
+        "ivg",
+        "epigenetic",
+        "epigenome"
+      ],
+      "access": {
+        "openAccess": false,
+        "fullText": "index-metadata"
+      },
+      "eligibility": null,
+      "verification": {
+        "level": "automated-metadata",
+        "checkedAt": "2026-12-04",
+        "confidence": 0.7,
+        "note": "Machine-filtered metadata; editorial review pending."
+      },
+      "signals": {
+        "baseRelevance": 97,
+        "novelty": 88,
+        "actionability": 62,
+        "authority": 90
+      },
+      "featured": false,
+      "status": "new",
+      "ingestedBy": "europepmc"
+    },
+    {
+      "id": "cumulus-cells-are-associated-with-an-actin-enriched-neck-structure-and-c9e39bc8",
+      "title": "Cumulus cells are associated with an actin-enriched neck structure and polar-body chromatin stabilisation during mouse oocyte meiosis I.",
+      "titleKo": "Cumulus cells are associated with an actin-enriched neck structure and polar-body chromatin stabilisation during mouse oocyte meiosis I.",
+      "kind": "paper",
+      "section": "papers",
+      "subsection": "paper",
+      "topics": [
+        "ivg-germline",
+        "single-molecule"
+      ],
+      "source": {
+        "name": "Europe PMC",
+        "type": "index",
+        "authority": 4,
+        "url": "https://europepmc.org/article/MED/43130471"
+      },
+      "publishedAt": "2026-12-03",
+      "deadlineAt": null,
+      "eventStart": null,
+      "eventEnd": null,
+      "location": null,
+      "url": "https://europepmc.org/article/MED/43130471",
+      "doi": "10.1093/reprod/xaag154",
+      "pmid": "43130471",
+      "authors": [
+        "Zhou C",
+        "Amoako A",
+        "McKinnon B",
+        "Homer HA."
+      ],
+      "summary": "During mitotic cytokinesis, a microtubule-rich intercellular bridge supports midbody organisation and subsequent abscission. Following meiosis I (MI), the oocyte progresses towards meiosis II (MII), while the first polar body (PB) remains adjacent to it. The organisation of the oocyte-PB interface and the behaviour of newly segregated PB chromosomes remain incompletely understood. Using live-cell imaging of mouse oocytes, we detected an actin-enriched neck at this interface more frequently in cumulus-oocyte complex (COC)-derived oocytes than in denuded oocytes (DOs). The neck was visualised using SiR-actin or externally applied phalloidin-488 and remained detectable after zona pellucida (ZP) removal. Co-culture of DOs with isolated cumulus cells did not restore an intact neck. A comparable phalloidin-positive structure was not detected f…",
+      "whyItMatters": "PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다.",
+      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
+      "tags": [
+        "in vitro gametogenesis",
+        "ivg",
+        "single-molecule",
+        "single molecule"
+      ],
+      "access": {
+        "openAccess": false,
+        "fullText": "index-metadata"
+      },
+      "eligibility": null,
+      "verification": {
+        "level": "automated-metadata",
+        "checkedAt": "2026-12-04",
+        "confidence": 0.7,
+        "note": "Machine-filtered metadata; editorial review pending."
+      },
+      "signals": {
+        "baseRelevance": 96,
+        "novelty": 88,
+        "actionability": 62,
+        "authority": 90
+      },
+      "featured": false,
+      "status": "new",
+      "ingestedBy": "europepmc"
+    },
+    {
       "id": "distinct-epigenetic-signatures-in-pluripotent-stem-cells-shape-dna-met-700d6ca3",
       "title": "Distinct epigenetic signatures in pluripotent stem cells shape DNA methylome reprogramming of the human germ line in vitro.",
       "titleKo": "Distinct epigenetic signatures in pluripotent stem cells shape DNA methylome reprogramming of the human germ line in vitro.",
@@ -1526,7 +1787,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1592,13 +1853,13 @@
         "embryogenesis"
       ],
       "access": {
-        "openAccess": false,
+        "openAccess": true,
         "fullText": "index-metadata"
       },
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1995,7 +2256,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -2060,7 +2321,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -2120,7 +2381,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -2184,7 +2445,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -2314,7 +2575,7 @@
       },
       "verification": {
         "level": "official-feed",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.88,
         "note": "Official NIH Guide RSS; eligibility and deadline require notice-level review."
       },
@@ -3539,12 +3800,71 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
       "signals": {
         "baseRelevance": 80,
+        "novelty": 88,
+        "actionability": 62,
+        "authority": 90
+      },
+      "featured": false,
+      "status": "new",
+      "ingestedBy": "europepmc"
+    },
+    {
+      "id": "holistic-integration-of-protein-interaction-datasets-establishes-a-fra-995f0a5e",
+      "title": "Holistic integration of protein interaction datasets establishes a framework for exploring the organization and composition of Caenorhabditis elegans germ granules.",
+      "titleKo": "Holistic integration of protein interaction datasets establishes a framework for exploring the organization and composition of Caenorhabditis elegans germ granules.",
+      "kind": "method",
+      "section": "papers",
+      "subsection": "method",
+      "topics": [
+        "ivg-germline",
+        "epigenetics"
+      ],
+      "source": {
+        "name": "Europe PMC",
+        "type": "index",
+        "authority": 4,
+        "url": "https://europepmc.org/article/MED/42979747"
+      },
+      "publishedAt": "2026-12-01",
+      "deadlineAt": null,
+      "eventStart": null,
+      "eventEnd": null,
+      "location": null,
+      "url": "https://europepmc.org/article/MED/42979747",
+      "doi": "10.1093/genetics/iyag305",
+      "pmid": "42979747",
+      "authors": [
+        "Wills C",
+        "Ashe A."
+      ],
+      "summary": "Spatiotemporal organization of biological molecules is a key driver of cellular processes, including many post-transcriptional epigenetic processes. The germline-specific germ granules are biomolecular condensates that act as hubs for mRNA and small RNA processing and are core regulators of germline gene expression programming. Germ granules have been studied extensively in Caenorhabditis elegans, and recent developments have led to many subdivisions of the germ granule into specialized compartments. Rapid advancements in microscopy and protein-protein interaction (PPI) screening techniques have produced a large amount of data towards characterizing the localization of proteins to specific granules. However, common methods used to probe PPIs are limited in their ability to robustly detect valid interactions, especially the multivalent an…",
+      "whyItMatters": "PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.",
+      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
+      "tags": [
+        "in vitro gametogenesis",
+        "ivg",
+        "epigenetic",
+        "epigenome"
+      ],
+      "access": {
+        "openAccess": true,
+        "fullText": "index-metadata"
+      },
+      "eligibility": null,
+      "verification": {
+        "level": "automated-metadata",
+        "checkedAt": "2026-12-04",
+        "confidence": 0.7,
+        "note": "Machine-filtered metadata; editorial review pending."
+      },
+      "signals": {
+        "baseRelevance": 88,
         "novelty": 88,
         "actionability": 62,
         "authority": 90
@@ -4457,7 +4777,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -4519,7 +4839,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -6085,7 +6405,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -6144,7 +6464,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -6203,7 +6523,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -6270,7 +6590,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -7461,7 +7781,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -7519,7 +7839,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -7586,7 +7906,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -7644,7 +7964,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -7706,7 +8026,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -7775,7 +8095,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -7832,7 +8152,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -7895,7 +8215,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -7955,7 +8275,68 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
+        "confidence": 0.7,
+        "note": "Machine-filtered metadata; editorial review pending."
+      },
+      "signals": {
+        "baseRelevance": 74,
+        "novelty": 88,
+        "actionability": 62,
+        "authority": 90
+      },
+      "featured": false,
+      "status": "new",
+      "ingestedBy": "europepmc"
+    },
+    {
+      "id": "gene-rich-fungus-gnat-germline-restricted-chromosomes-are-largely-tran-91e8e85d",
+      "title": "Gene-rich fungus gnat germline-restricted chromosomes are largely transcriptionally quiescent.",
+      "titleKo": "Gene-rich fungus gnat germline-restricted chromosomes are largely transcriptionally quiescent.",
+      "kind": "paper",
+      "section": "papers",
+      "subsection": "paper",
+      "topics": [
+        "ivg-germline"
+      ],
+      "source": {
+        "name": "Europe PMC",
+        "type": "index",
+        "authority": 4,
+        "url": "https://europepmc.org/article/MED/42869431"
+      },
+      "publishedAt": "2026-12-01",
+      "deadlineAt": null,
+      "eventStart": null,
+      "eventEnd": null,
+      "location": null,
+      "url": "https://europepmc.org/article/MED/42869431",
+      "doi": "10.1093/genetics/iyag283",
+      "pmid": "42869431",
+      "authors": [
+        "Kyriacou RG",
+        "Herbette M",
+        "Baird RB",
+        "Monteith KM",
+        "Yamashita YM",
+        "Ross L",
+        "Hodson CN."
+      ],
+      "summary": "Germline-restricted chromosomes (GRCs) constitute a unique class of chromosomes confined to germ cells. Arising in multiple evolutionarily distant lineages, GRCs have been identified in 3 insect families (nonbiting midges, gall midges, and fungus gnats), each within the order Diptera. Genomic characterization in fungus gnats has revealed GRCs to be large, gene-rich chromosomes, which, together with their persistence over millennia, implies they play important biological roles within this clade. However, transcription from these chromosomes has yet to be demonstrated, leaving key questions about their function and activity unresolved. Here, we present the first direct analysis of GRC transcription in Diptera, combining immunofluorescence staining with bulk RNA-seq data in the fungus gnat Bradysia coprophila (Sciaridae). We find that trans…",
+      "whyItMatters": "PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.",
+      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
+      "tags": [
+        "in vitro gametogenesis",
+        "ivg"
+      ],
+      "access": {
+        "openAccess": true,
+        "fullText": "index-metadata"
+      },
+      "eligibility": null,
+      "verification": {
+        "level": "automated-metadata",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -8012,7 +8393,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -8075,7 +8456,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -8141,7 +8522,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -8200,7 +8581,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -11314,6 +11695,64 @@
       "subsection": "research-experience"
     },
     {
+      "id": "fine-architecture-and-mechanism-of-pic-assembly-at-natural-genomic-pro-7375f7a1",
+      "title": "Fine architecture and mechanism of PIC assembly at natural genomic promoters.",
+      "titleKo": "Fine architecture and mechanism of PIC assembly at natural genomic promoters.",
+      "kind": "paper",
+      "section": "papers",
+      "subsection": "paper",
+      "topics": [
+        "epigenetics"
+      ],
+      "source": {
+        "name": "Europe PMC",
+        "type": "index",
+        "authority": 4,
+        "url": "https://europepmc.org/article/MED/43118936"
+      },
+      "publishedAt": "2026-12-01",
+      "deadlineAt": null,
+      "eventStart": null,
+      "eventEnd": null,
+      "location": null,
+      "url": "https://europepmc.org/article/MED/43118936",
+      "doi": "10.1016/j.molcel.2026.11.012",
+      "pmid": "43118936",
+      "authors": [
+        "Chen H",
+        "Lang OW",
+        "Lai WKM",
+        "Pugh BF."
+      ],
+      "summary": "How human transcription pre-initiation complexes (PICs) naturally assemble at promoters and enhancers genome-wide remains poorly understood, including the role of the +1 nucleosome. Using single-base-pair resolution ChIP-exo coupled to same-molecule measurements of nucleosome rotational phasing, we investigated the molecular architecture and mechanism governing PIC assembly. We find that +1 nucleosomes possess robust DNA-encoded rotational phasing that engages TFIID (TAF3). Upstream sequence-specific transcription factors (SP1, GABPA, and NFYC) tether TFIID (TAF4) and TFIIA to concentrate and orient TBP and the PIC near selected DNA gyres, as predicted by cryo- EM. Triptolide treatment suggests an activator-guided intra-TFIID hand-off of TBP. Such placement positions RNA polymerase II to conduct a tightly focused search (∼5 bp) for the o…",
+      "whyItMatters": "chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.",
+      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
+      "tags": [
+        "epigenetic",
+        "epigenome"
+      ],
+      "access": {
+        "openAccess": false,
+        "fullText": "index-metadata"
+      },
+      "eligibility": null,
+      "verification": {
+        "level": "automated-metadata",
+        "checkedAt": "2026-12-04",
+        "confidence": 0.7,
+        "note": "Machine-filtered metadata; editorial review pending."
+      },
+      "signals": {
+        "baseRelevance": 74,
+        "novelty": 88,
+        "actionability": 62,
+        "authority": 90
+      },
+      "featured": false,
+      "status": "new",
+      "ingestedBy": "europepmc"
+    },
+    {
       "id": "investigating-the-effect-of-gallic-acid-during-acute-and-chronic-expos-db3cbbd4",
       "title": "Investigating the Effect of Gallic Acid During Acute and Chronic Exposure to Acetaldehyde in Liver Cells: Targeting Epigenetic Modifications.",
       "titleKo": "Investigating the Effect of Gallic Acid During Acute and Chronic Exposure to Acetaldehyde in Liver Cells: Targeting Epigenetic Modifications.",
@@ -11361,7 +11800,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -11432,7 +11871,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -11489,7 +11928,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -11551,7 +11990,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-04",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -15952,470 +16391,6 @@
       },
       "signals": {
         "baseRelevance": 74,
-        "novelty": 88,
-        "actionability": 62,
-        "authority": 90
-      },
-      "featured": false,
-      "status": "new",
-      "ingestedBy": "europepmc"
-    },
-    {
-      "id": "fertility-benefits-impact-on-job-satisfaction-job-retention-and-job-de-603fc841",
-      "title": "Fertility benefits: impact on job satisfaction, job retention and job decision making for female physicians and medical students: A cross-sectional survey",
-      "titleKo": "Fertility benefits: impact on job satisfaction, job retention and job decision making for female physicians and medical students: A cross-sectional survey",
-      "kind": "paper",
-      "section": "papers",
-      "subsection": "paper",
-      "topics": [
-        "ivg-germline"
-      ],
-      "source": {
-        "name": "Europe PMC",
-        "type": "index",
-        "authority": 4,
-        "url": "https://doi.org/10.21203/rs.3.rs-11435321/v1"
-      },
-      "publishedAt": "2026-11-23",
-      "deadlineAt": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "location": null,
-      "url": "https://doi.org/10.21203/rs.3.rs-11435321/v1",
-      "doi": "10.21203/rs.3.rs-11435321/v1",
-      "pmid": null,
-      "authors": [
-        "Rivera AN",
-        "Sharifi M",
-        "Paul R",
-        "Veade A."
-      ],
-      "summary": "Abstract Background: To evaluate physician and medical student satisfaction with their assisted reproductive technology (ART) and oocyte cryopreservation coverage and its impact on job satisfaction and career decision making. Methods We disseminated a national, online, cross-sectional survey conducted from October 2024-March 2025. We included US-based physicians and medical students, 18–44 years of age, English speaking, assigned female at birth, utilizing their employer or school insurance for ART or oocyte cryopreservation. Results Two hundred eighty-two people completed the screening questions and were eligible, 233 completed the survey (83% completion rate). Forty-five percent were dissatisfied with their employer fertility benefit and 67% agreed having comprehensive fertility benefits would improve job satisfaction. Nearly two-third…",
-      "whyItMatters": "PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.",
-      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
-      "tags": [
-        "in vitro gametogenesis",
-        "ivg"
-      ],
-      "access": {
-        "openAccess": false,
-        "fullText": "index-metadata"
-      },
-      "eligibility": null,
-      "verification": {
-        "level": "automated-metadata",
-        "checkedAt": "2026-11-27",
-        "confidence": 0.7,
-        "note": "Machine-filtered metadata; editorial review pending."
-      },
-      "signals": {
-        "baseRelevance": 74,
-        "novelty": 88,
-        "actionability": 62,
-        "authority": 90
-      },
-      "featured": false,
-      "status": "new",
-      "ingestedBy": "europepmc"
-    },
-    {
-      "id": "pain-assessment-and-analgesic-use-following-the-implementation-of-a-pa-75a0e23f",
-      "title": "Pain assessment and analgesic use following the implementation of a pain management protocol during IVF: a prospective study.",
-      "titleKo": "Pain assessment and analgesic use following the implementation of a pain management protocol during IVF: a prospective study.",
-      "kind": "method",
-      "section": "papers",
-      "subsection": "method",
-      "topics": [
-        "ivg-germline",
-        "events-funding"
-      ],
-      "source": {
-        "name": "Europe PMC",
-        "type": "index",
-        "authority": 4,
-        "url": "https://europepmc.org/article/MED/43057427"
-      },
-      "publishedAt": "2026-11-19",
-      "deadlineAt": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "location": null,
-      "url": "https://europepmc.org/article/MED/43057427",
-      "doi": "10.1016/j.jogoh.2026.103331",
-      "pmid": "43057427",
-      "authors": [
-        "Hill E",
-        "Cathelain A",
-        "Beaucamp F",
-        "Simon V",
-        "Leroy M",
-        "Plouvier P",
-        "Rubod C."
-      ],
-      "summary": "Objective The ENDALGOFIV 1 study evaluated pain during IVF in patients with and without endometriosis, showing stable pain levels in patients with endometriosis but increased pain in those without endometriosis. Following the implementation of a standardized analgesic protocol, this study aimed to assess pain management in real-life clinical practice by evaluating pain levels and actual analgesic use during IVF, and comparing pain levels with those observed in the ENDALGOFIV 1 study. Design A prospective, monocentric, observational cohort study with a historical control group (ENDALGOFIV 1) was conducted in the Lille University Hospital ART department from January 2023 to March 2024. Exposure Pain assessment questionnaires using validated scales were completed at key points in the IVF course: before starting treatments, at the end of sti…",
-      "whyItMatters": "PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 교육·네트워킹·발표 또는 funding 기회로 전환할 수 있는 행동 가능한 공고다.",
-      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
-      "tags": [
-        "in vitro gametogenesis",
-        "ivg",
-        "conference",
-        "workshop"
-      ],
-      "access": {
-        "openAccess": false,
-        "fullText": "index-metadata"
-      },
-      "eligibility": null,
-      "verification": {
-        "level": "automated-metadata",
-        "checkedAt": "2026-11-24",
-        "confidence": 0.7,
-        "note": "Machine-filtered metadata; editorial review pending."
-      },
-      "signals": {
-        "baseRelevance": 81,
-        "novelty": 88,
-        "actionability": 62,
-        "authority": 90
-      },
-      "featured": false,
-      "status": "new",
-      "ingestedBy": "europepmc"
-    },
-    {
-      "id": "identification-of-a-somatic-h3k23me3-methyltransferase-set-19-in-c-ele-fbc8b676",
-      "title": "Identification of a somatic H3K23me3 methyltransferase SET-19 in C. elegans",
-      "titleKo": "Identification of a somatic H3K23me3 methyltransferase SET-19 in C. elegans",
-      "kind": "preprint",
-      "section": "papers",
-      "subsection": "preprint",
-      "topics": [
-        "epigenetics",
-        "ivg-germline"
-      ],
-      "source": {
-        "name": "bioRxiv",
-        "type": "index",
-        "authority": 3,
-        "url": "https://www.biorxiv.org/content/10.64898/2026.03.24.713969v2"
-      },
-      "publishedAt": "2026-11-14",
-      "deadlineAt": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "location": null,
-      "url": "https://www.biorxiv.org/content/10.64898/2026.03.24.713969v2",
-      "doi": "10.64898/2026.03.24.713969",
-      "pmid": null,
-      "authors": [
-        "Xu, M.",
-        "Fan, Z.",
-        "Yan, C.",
-        "Chen, X.",
-        "Huang, X.",
-        "Zhu, C.",
-        "Hong, M.",
-        "Cheng, J.",
-        "Hou, X.",
-        "Li, S.",
-        "Li, M.",
-        "Zhao, Z.",
-        "Shi, Y.",
-        "Huang, M.",
-        "Guang, S.",
-        "Feng, X."
-      ],
-      "summary": "Histone methylation plays essential roles in modulating chromatin organization and gene expression. H3K23 methylation is a conserved histone modification, yet its biological roles and the enzymes responsible for its deposition remain poorly understood. Here, we show that the loss of set-19 leads to a pronounced reduction in H3K23 methylation in C. elegans, as revealed by quantitative mass spectrometry, western blotting, and immunofluorescence staining. In vitro biochemical assays show that recombinant SET-19 proteins purified from E. coli directly catalyze H3K23 methylation. Genome-wide chromatin immunoprecipitation assays reveal that H3K23me3 is enriched at heterochromatic regions and that loss of set-19 alters H3K23me3 levels, accompanied by derepression of a subset of genes. Genetic analyses indicate that SET-19 is dispensable for bot…",
-      "whyItMatters": "chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.",
-      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
-      "tags": [
-        "epigenetic",
-        "epigenome",
-        "in vitro gametogenesis",
-        "ivg"
-      ],
-      "access": {
-        "openAccess": true,
-        "fullText": "index-metadata"
-      },
-      "eligibility": null,
-      "verification": {
-        "level": "preprint",
-        "checkedAt": "2026-11-19",
-        "confidence": 0.58,
-        "note": "Not peer reviewed; metadata and abstract automatically filtered."
-      },
-      "signals": {
-        "baseRelevance": 96,
-        "novelty": 88,
-        "actionability": 62,
-        "authority": 76
-      },
-      "featured": false,
-      "status": "new",
-      "ingestedBy": "biorxiv"
-    },
-    {
-      "id": "label-free-imaging-reveals-lipid-droplet-dynamics-during-mouse-preimpl-bfb8f821",
-      "title": "Label-free imaging reveals lipid droplet dynamics during mouse preimplantation development.",
-      "titleKo": "Label-free imaging reveals lipid droplet dynamics during mouse preimplantation development.",
-      "kind": "paper",
-      "section": "papers",
-      "subsection": "paper",
-      "topics": [
-        "ivg-germline",
-        "developmental-biology"
-      ],
-      "source": {
-        "name": "Europe PMC",
-        "type": "index",
-        "authority": 4,
-        "url": "https://europepmc.org/article/MED/43026682"
-      },
-      "publishedAt": "2026-11-14",
-      "deadlineAt": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "location": null,
-      "url": "https://europepmc.org/article/MED/43026682",
-      "doi": "10.1093/biolre/ioag250",
-      "pmid": "43026682",
-      "authors": [
-        "Sun H",
-        "Qi Y",
-        "Liang C",
-        "Zhang Y",
-        "Xiao T",
-        "Luo Y",
-        "Yu Y."
-      ],
-      "summary": "Preimplantation embryo development is fundamental to understanding developmental biology and reproductive medicine. Its process requires precise spatiotemporal regulations in which lipid metabolism plays a crucial role. The spatiotemporal dynamics of lipid droplets (LDs), which are important components of embryonic lipid metabolism, in individual embryos remain obscure because of technical limitations. To address this challenge, we developed a submicrometre-level 3D imaging and analysis method based on a label-free imaging system (FI) to quantitatively assess lipid amounts and profiles in individual embryos. Using a third-harmonic generation (THG) channel, LDs were identified and quantified in individual embryos. Our findings revealed that the morphological characteristics of LDs in oocytes vary across different mouse strains. Notably, w…",
-      "whyItMatters": "PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다.",
-      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
-      "tags": [
-        "in vitro gametogenesis",
-        "ivg",
-        "early embryo",
-        "embryogenesis"
-      ],
-      "access": {
-        "openAccess": false,
-        "fullText": "index-metadata"
-      },
-      "eligibility": null,
-      "verification": {
-        "level": "automated-metadata",
-        "checkedAt": "2026-11-19",
-        "confidence": 0.7,
-        "note": "Machine-filtered metadata; editorial review pending."
-      },
-      "signals": {
-        "baseRelevance": 87,
-        "novelty": 88,
-        "actionability": 62,
-        "authority": 90
-      },
-      "featured": false,
-      "status": "new",
-      "ingestedBy": "europepmc"
-    },
-    {
-      "id": "dna-methylation-in-bovine-mastitis-regulatory-mechanisms-shared-networ-b0d99a4f",
-      "title": "DNA Methylation in Bovine Mastitis: Regulatory Mechanisms, Shared Networks, and Translational Prospects.",
-      "titleKo": "DNA Methylation in Bovine Mastitis: Regulatory Mechanisms, Shared Networks, and Translational Prospects.",
-      "kind": "review",
-      "section": "papers",
-      "subsection": "review",
-      "topics": [
-        "epigenetics",
-        "crispr-engineering"
-      ],
-      "source": {
-        "name": "Europe PMC",
-        "type": "index",
-        "authority": 4,
-        "url": "https://europepmc.org/article/MED/43015998"
-      },
-      "publishedAt": "2026-11-11",
-      "deadlineAt": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "location": null,
-      "url": "https://europepmc.org/article/MED/43015998",
-      "doi": "10.1177/15578100261505543",
-      "pmid": "43015998",
-      "authors": [
-        "Dwivedi S",
-        "Kumar A."
-      ],
-      "summary": "Bovine mastitis is a multifactorial inflammatory disease shaped by interactions among host genetics, physiological state, environmental exposure, management, and pathogen characteristics. DNA methylation is an important regulatory mechanism linking these factors with changes in mammary immunity, metabolism, and secretory function. This review synthesizes evidence from methylome and integrated methylome-transcriptome studies in blood cells, mammary tissue, and milk somatic cells. Mastitis associated with Staphylococcus aureus, Escherichia coli, Streptococcus uberis, Staphylococcus chromogenes, Streptococcus agalactiae , and Prototheca spp. shows distinct but overlapping methylation changes affecting cytokine signaling, leukocyte recruitment, antigen processing, epithelial integrity, and mammary metabolism. Recurrent methylation-expression…",
-      "whyItMatters": "chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다.",
-      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
-      "tags": [
-        "epigenetic",
-        "epigenome",
-        "crispr",
-        "dcas9"
-      ],
-      "access": {
-        "openAccess": false,
-        "fullText": "index-metadata"
-      },
-      "eligibility": null,
-      "verification": {
-        "level": "automated-metadata",
-        "checkedAt": "2026-11-16",
-        "confidence": 0.7,
-        "note": "Machine-filtered metadata; editorial review pending."
-      },
-      "signals": {
-        "baseRelevance": 95,
-        "novelty": 88,
-        "actionability": 62,
-        "authority": 90
-      },
-      "featured": false,
-      "status": "new",
-      "ingestedBy": "europepmc"
-    },
-    {
-      "id": "epigenetic-heterogeneity-in-breast-tumours-informs-diagnosis-and-progn-892856b4",
-      "title": "Epigenetic heterogeneity in breast tumours informs diagnosis and prognosis.",
-      "titleKo": "Epigenetic heterogeneity in breast tumours informs diagnosis and prognosis.",
-      "kind": "paper",
-      "section": "papers",
-      "subsection": "paper",
-      "topics": [
-        "epigenetics",
-        "single-molecule"
-      ],
-      "source": {
-        "name": "Europe PMC",
-        "type": "index",
-        "authority": 4,
-        "url": "https://europepmc.org/article/MED/43015472"
-      },
-      "publishedAt": "2026-11-11",
-      "deadlineAt": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "location": null,
-      "url": "https://europepmc.org/article/MED/43015472",
-      "doi": "10.1038/s41586-026-11230-y",
-      "pmid": "43015472",
-      "authors": [
-        "Furth N",
-        "Riemenschneider C",
-        "Arieli Y",
-        "Avni M",
-        "Povolotski MY",
-        "Yung H",
-        "Karagach S",
-        "Atrakchi O",
-        "Erez N",
-        "Salame TM",
-        "Noberini R",
-        "Durand A",
-        "Jouault G",
-        "Dassa B",
-        "Zerbib M",
-        "Oren R",
-        "Golani O",
-        "Bar-Zakai B",
-        "Mavor Y",
-        "Friedman-Eldar O",
-        "Kadar-Sfarad H",
-        "Gilron S",
-        "Givon-Madhala O",
-        "Ronel N",
-        "Abu-Rmilah F"
-      ],
-      "summary": "Breast cancer, the most diagnosed cancer among women, is stratified by gene expression patterns into luminal and basal-like subtypes, and the latter is associated with worse prognosis 1-3 . Recent advances in single-cell technologies have underscored the presence of intratumour heterogeneity, which poses substantial challenges in cancer treatment and achieving long-term disease-free survival 4-7 . Here we extensively profile epigenetic heterogeneity in a cohort of treatment-naive human luminal tumours, which were obtained directly after surgical resection. By applying a single-cell epigenetic approach based on cytometry by time-of-flight, we identify a recurrent subpopulation of basal-like cells in luminal tumours with a conserved epigenetic signature across patients. These basal-like cells, also identified by deconvolution of whole-geno…",
-      "whyItMatters": "chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. 정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다.",
-      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
-      "tags": [
-        "epigenetic",
-        "epigenome",
-        "single-molecule",
-        "single molecule"
-      ],
-      "access": {
-        "openAccess": false,
-        "fullText": "index-metadata"
-      },
-      "eligibility": null,
-      "verification": {
-        "level": "automated-metadata",
-        "checkedAt": "2026-11-16",
-        "confidence": 0.7,
-        "note": "Machine-filtered metadata; editorial review pending."
-      },
-      "signals": {
-        "baseRelevance": 95,
-        "novelty": 88,
-        "actionability": 62,
-        "authority": 90
-      },
-      "featured": false,
-      "status": "new",
-      "ingestedBy": "europepmc"
-    },
-    {
-      "id": "methmarkerdb-2-0-an-expanded-and-functionally-annotated-database-for-c-6fcf5102",
-      "title": "MethMarkerDB 2.0: an expanded and functionally annotated database for cancer DNA methylation biomarkers.",
-      "titleKo": "MethMarkerDB 2.0: an expanded and functionally annotated database for cancer DNA methylation biomarkers.",
-      "kind": "paper",
-      "section": "papers",
-      "subsection": "paper",
-      "topics": [
-        "epigenetics",
-        "crispr-engineering"
-      ],
-      "source": {
-        "name": "Europe PMC",
-        "type": "index",
-        "authority": 4,
-        "url": "https://europepmc.org/article/MED/43010850"
-      },
-      "publishedAt": "2026-11-11",
-      "deadlineAt": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "location": null,
-      "url": "https://europepmc.org/article/MED/43010850",
-      "doi": "10.1093/nar/gkag1109",
-      "pmid": "43010850",
-      "authors": [
-        "Sun Y",
-        "Peng Z",
-        "Zhong L",
-        "Li Z",
-        "Hao Y",
-        "Zhou Q",
-        "Li G."
-      ],
-      "summary": "Cancer-associated differentially methylated regions (DMRs) are promising biomarkers for cancer diagnosis, prognosis, and therapeutic response, but their biological significance and potential applications remain to be systematically explored across datasets. To support this, we released MethMarkerDB 2.0 (https://methmarkerdb.hzau.edu.cn/v2), which provides several improvements over the previous version: (i) Expands the data resource from 13 to 21 cancer types and from 658 to 1236 whole-genome methylome samples, comprising ∼5.6 million candidate DMRs and 6411 literature-curated biomarker records.(ii) Integrates 450K DNA methylation data from The Cancer Genome Atlas and Epigenome-Wide Association Study Atlas and transcript annotations into the \"MethMarker Gene Search\" module. These data provide complementary evidence from independent datase…",
-      "whyItMatters": "chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다.",
-      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
-      "tags": [
-        "epigenetic",
-        "epigenome",
-        "crispr",
-        "dcas9"
-      ],
-      "access": {
-        "openAccess": false,
-        "fullText": "index-metadata"
-      },
-      "eligibility": null,
-      "verification": {
-        "level": "automated-metadata",
-        "checkedAt": "2026-11-16",
-        "confidence": 0.7,
-        "note": "Machine-filtered metadata; editorial review pending."
-      },
-      "signals": {
-        "baseRelevance": 95,
         "novelty": 88,
         "actionability": 62,
         "authority": 90

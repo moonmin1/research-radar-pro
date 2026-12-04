@@ -1,20 +1,20 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T07:01:46+09:00",
+  "generatedAt": "2026-12-04T20:28:38+09:00",
   "title": "Research Radar — 2026-12-04",
   "itemIds": [
     "stowers-research-scholars",
     "stanford-biosciences-phd-2027",
+    "dehiertad-a-novel-algorithm-for-decoding-deeply-hierarchical-tads-usin-0cd6a3b6",
     "janelia-visiting-scientist",
+    "expanding-the-zebrafish-cre-toolbox-endothelial-drivers-germline-recom-ac0f553d",
     "zbtb7a-and-zbtb7b-play-opposing-roles-to-rheostat-ctcf-mediated-chroma-d7134f8a",
     "ticking-in-space-and-time-chromatin-dynamics-3d-genome-organization-an-e8cfb66c",
-    "mapping-the-three-dimensional-chromatin-structure-of-the-harpegnathos-d466136d",
-    "genomic-imprinting-of-the-metabolic-regulator-gene-klf14-is-regulated-35895f5e",
-    "engage-and-release-visits-to-transcriptional-clusters-enable-hyperacti-5a3b950e"
+    "mapping-the-three-dimensional-chromatin-structure-of-the-harpegnathos-d466136d"
   ],
   "counts": {
     "total": 250,
-    "new72h": 31,
+    "new72h": 38,
     "papers": 237,
     "opportunities": 8,
     "graduate": 5,
