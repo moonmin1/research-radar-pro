@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T20:28:38+09:00",
+  "generatedAt": "2026-12-05T13:09:40+09:00",
   "sources": [
     {
       "id": "curated",
       "label": "Curated editorial layer",
       "status": "healthy",
-      "lastSuccess": "2026-12-04T20:28:38+09:00",
+      "lastSuccess": "2026-12-05T13:09:40+09:00",
       "latencyMs": 0,
       "items": 30,
       "message": "Editorial records have deduplication priority over automated metadata."
@@ -14,37 +14,37 @@
       "id": "europepmc",
       "label": "Europe PMC",
       "status": "healthy",
-      "lastSuccess": "2026-12-04T20:28:38+09:00",
-      "latencyMs": 6538,
-      "items": 49,
-      "message": "Received 140; retained 49 after relevance filtering."
+      "lastSuccess": "2026-12-05T13:09:40+09:00",
+      "latencyMs": 16792,
+      "items": 44,
+      "message": "Received 140; retained 44 after relevance filtering."
     },
     {
       "id": "biorxiv",
       "label": "bioRxiv",
       "status": "healthy",
-      "lastSuccess": "2026-12-04T20:28:38+09:00",
-      "latencyMs": 1716,
-      "items": 0,
-      "message": "Received 30; retained 0 after relevance filtering."
+      "lastSuccess": "2026-12-05T13:09:40+09:00",
+      "latencyMs": 2100,
+      "items": 2,
+      "message": "Received 30; retained 2 after relevance filtering."
     },
     {
       "id": "nih-rss",
       "label": "NIH Guide RSS",
       "status": "healthy",
-      "lastSuccess": "2026-12-04T20:28:38+09:00",
-      "latencyMs": 259,
+      "lastSuccess": "2026-12-05T13:09:40+09:00",
+      "latencyMs": 48,
       "items": 1,
-      "message": "Received 4; retained 1 after relevance filtering."
+      "message": "Received 13; retained 1 after relevance filtering."
     },
     {
       "id": "page-watch",
       "label": "Curated programme page-watch",
       "status": "healthy",
-      "lastSuccess": "2026-12-04T20:28:38+09:00",
-      "latencyMs": 7427,
-      "items": 9,
-      "message": "Checked 10 pages; 1 change/error flags added."
+      "lastSuccess": "2026-12-05T13:09:40+09:00",
+      "latencyMs": 13845,
+      "items": 10,
+      "message": "Checked 10 pages; 2 change/error flags added."
     }
   ]
 }

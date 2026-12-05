@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:28:38+09:00",
+  "generatedAt": "2026-12-05T13:09:40+09:00",
   "items": [
     {
       "id": "watch-error-stowers-scholars-2026-08-23",
@@ -2168,6 +2168,33 @@
       ],
       "section": "graduate",
       "detectedAt": "2026-12-04T07:02:05+09:00",
+      "reason": "Visible page content hash changed; editorial review required.",
+      "status": "needs-review"
+    },
+    {
+      "id": "watch-cshl-phd-2026-12-05",
+      "pageId": "cshl-phd",
+      "name": "CSHL PhD Admissions",
+      "url": "https://www.cshl.edu/phd-program/how-to-apply/",
+      "topics": [
+        "us-opportunity"
+      ],
+      "section": "graduate",
+      "detectedAt": "2026-12-05T13:10:02+09:00",
+      "reason": "Visible page content hash changed; editorial review required.",
+      "status": "needs-review"
+    },
+    {
+      "id": "watch-janelia-visiting-2026-12-05",
+      "pageId": "janelia-visiting",
+      "name": "Janelia Visiting Scientists",
+      "url": "https://www.janelia.org/you-janelia/visiting-scientists",
+      "topics": [
+        "us-opportunity",
+        "single-molecule"
+      ],
+      "section": "opportunities",
+      "detectedAt": "2026-12-05T13:10:12+09:00",
       "reason": "Visible page content hash changed; editorial review required.",
       "status": "needs-review"
     }
