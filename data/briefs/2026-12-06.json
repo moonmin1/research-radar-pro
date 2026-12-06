@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T12:45:24+09:00",
+  "title": "Research Radar — 2026-12-06",
+  "itemIds": [
+    "stowers-research-scholars",
+    "stanford-biosciences-phd-2027",
+    "janelia-visiting-scientist",
+    "functional-variant-rs4151680-in-5q31-3-confers-major-depressive-disord-719fb7b1",
+    "dehiertad-a-novel-algorithm-for-decoding-deeply-hierarchical-tads-usin-0cd6a3b6",
+    "expanding-the-zebrafish-cre-toolbox-endothelial-drivers-germline-recom-ac0f553d",
+    "distinct-epigenetic-signatures-in-pluripotent-stem-cells-shape-dna-met-700d6ca3",
+    "beyond-dmrt1-multi-omics-and-single-cell-insights-into-sex-differentia-00d674ec"
+  ],
+  "counts": {
+    "total": 250,
+    "new72h": 11,
+    "papers": 237,
+    "opportunities": 8,
+    "graduate": 5,
+    "deadlines": 6
+  }
+}

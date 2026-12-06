@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T13:09:40+09:00",
+  "generatedAt": "2026-12-06T12:45:24+09:00",
   "sources": [
     {
       "id": "curated",
       "label": "Curated editorial layer",
       "status": "healthy",
-      "lastSuccess": "2026-12-05T13:09:40+09:00",
+      "lastSuccess": "2026-12-06T12:45:24+09:00",
       "latencyMs": 0,
       "items": 30,
       "message": "Editorial records have deduplication priority over automated metadata."
@@ -14,26 +14,26 @@
       "id": "europepmc",
       "label": "Europe PMC",
       "status": "healthy",
-      "lastSuccess": "2026-12-05T13:09:40+09:00",
-      "latencyMs": 16792,
-      "items": 44,
-      "message": "Received 140; retained 44 after relevance filtering."
+      "lastSuccess": "2026-12-06T12:45:24+09:00",
+      "latencyMs": 14738,
+      "items": 47,
+      "message": "Received 140; retained 47 after relevance filtering."
     },
     {
       "id": "biorxiv",
       "label": "bioRxiv",
       "status": "healthy",
-      "lastSuccess": "2026-12-05T13:09:40+09:00",
-      "latencyMs": 2100,
-      "items": 2,
-      "message": "Received 30; retained 2 after relevance filtering."
+      "lastSuccess": "2026-12-06T12:45:24+09:00",
+      "latencyMs": 1555,
+      "items": 0,
+      "message": "Received 30; retained 0 after relevance filtering."
     },
     {
       "id": "nih-rss",
       "label": "NIH Guide RSS",
       "status": "healthy",
-      "lastSuccess": "2026-12-05T13:09:40+09:00",
-      "latencyMs": 48,
+      "lastSuccess": "2026-12-06T12:45:24+09:00",
+      "latencyMs": 90,
       "items": 1,
       "message": "Received 13; retained 1 after relevance filtering."
     },
@@ -41,10 +41,10 @@
       "id": "page-watch",
       "label": "Curated programme page-watch",
       "status": "healthy",
-      "lastSuccess": "2026-12-05T13:09:40+09:00",
-      "latencyMs": 13845,
-      "items": 10,
-      "message": "Checked 10 pages; 2 change/error flags added."
+      "lastSuccess": "2026-12-06T12:45:24+09:00",
+      "latencyMs": 4761,
+      "items": 9,
+      "message": "Checked 10 pages; 3 change/error flags added."
     }
   ]
 }

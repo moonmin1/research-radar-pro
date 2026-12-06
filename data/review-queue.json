@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:09:40+09:00",
+  "generatedAt": "2026-12-06T12:45:24+09:00",
   "items": [
     {
       "id": "watch-error-stowers-scholars-2026-08-23",
@@ -2195,6 +2195,48 @@
       ],
       "section": "opportunities",
       "detectedAt": "2026-12-05T13:10:12+09:00",
+      "reason": "Visible page content hash changed; editorial review required.",
+      "status": "needs-review"
+    },
+    {
+      "id": "watch-cshl-urp-2026-12-06",
+      "pageId": "cshl-urp",
+      "name": "CSHL Undergraduate Research Program",
+      "url": "https://www.cshl.edu/education/undergraduate-research-program/",
+      "topics": [
+        "us-opportunity"
+      ],
+      "section": "opportunities",
+      "detectedAt": "2026-12-06T12:45:42+09:00",
+      "reason": "Visible page content hash changed; editorial review required.",
+      "status": "needs-review"
+    },
+    {
+      "id": "watch-error-stowers-scholars-2026-12-06",
+      "pageId": "stowers-scholars",
+      "name": "Stowers Research Scholars",
+      "url": "https://www.stowers.org/gradschool/research-scholars",
+      "topics": [
+        "us-opportunity"
+      ],
+      "section": "opportunities",
+      "detectedAt": "2026-12-06T12:45:44+09:00",
+      "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
+      "status": "check-failed"
+    },
+    {
+      "id": "watch-cshl-meetings-2026-12-06",
+      "pageId": "cshl-meetings",
+      "name": "CSHL Meetings",
+      "url": "https://meetings.cshl.edu/",
+      "topics": [
+        "events-funding",
+        "3d-genome",
+        "epigenetics",
+        "ivg-germline"
+      ],
+      "section": "opportunities",
+      "detectedAt": "2026-12-06T12:45:44+09:00",
       "reason": "Visible page content hash changed; editorial review required.",
       "status": "needs-review"
     }
