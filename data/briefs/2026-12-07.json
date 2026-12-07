@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T13:07:09+09:00",
+  "title": "Research Radar — 2026-12-07",
+  "itemIds": [
+    "stowers-research-scholars",
+    "stanford-biosciences-phd-2027",
+    "janelia-visiting-scientist",
+    "functional-variant-rs4151680-in-5q31-3-confers-major-depressive-disord-719fb7b1",
+    "dehiertad-a-novel-algorithm-for-decoding-deeply-hierarchical-tads-usin-0cd6a3b6",
+    "expanding-the-zebrafish-cre-toolbox-endothelial-drivers-germline-recom-ac0f553d",
+    "protein-pull-down-from-nuclear-extracts-yields-functional-cohesin-and-7ab1a19f",
+    "zbtb7a-and-zbtb7b-play-opposing-roles-to-rheostat-ctcf-mediated-chroma-d7134f8a"
+  ],
+  "counts": {
+    "total": 250,
+    "new72h": 9,
+    "papers": 237,
+    "opportunities": 8,
+    "graduate": 5,
+    "deadlines": 6
+  }
+}
