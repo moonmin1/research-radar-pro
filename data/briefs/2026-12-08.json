@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T17:04:36+09:00",
+  "title": "Research Radar — 2026-12-08",
+  "itemIds": [
+    "stowers-research-scholars",
+    "stanford-biosciences-phd-2027",
+    "janelia-visiting-scientist",
+    "oral-administration-of-plant-derived-extracellular-vesicles-and-ovaria-8f0e001d",
+    "functional-variant-rs4151680-in-5q31-3-confers-major-depressive-disord-719fb7b1",
+    "dehiertad-a-novel-algorithm-for-decoding-deeply-hierarchical-tads-usin-0cd6a3b6",
+    "protein-pull-down-from-nuclear-extracts-yields-functional-cohesin-and-7ab1a19f",
+    "mit-biology-phd-2027"
+  ],
+  "counts": {
+    "total": 250,
+    "new72h": 5,
+    "papers": 237,
+    "opportunities": 8,
+    "graduate": 5,
+    "deadlines": 6
+  }
+}
