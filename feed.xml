@@ -5,7 +5,7 @@
     <link>./</link>
     <description>Personalized papers, conferences and research opportunities, and graduate admissions.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:04:36 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:32:59 +0900</lastBuildDate>
     <item>
       <title>Stowers Research Scholars — international 지원 가능 postbac 연구 프로그램</title>
       <link>https://www.stowers.org/gradschool/research-scholars</link>
@@ -187,15 +187,6 @@
       <description>정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
     </item>
     <item>
-      <title>hnRNPK cooperates with hnRNPA2B1 to regulate alternative splicing during pachytene progression in male meiosis.</title>
-      <link>https://europepmc.org/article/MED/43131013</link>
-      <guid isPermaLink="false">hnrnpk-cooperates-with-hnrnpa2b1-to-regulate-alternative-splicing-duri-7a83f7da</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>ivg-germline, epigenetics</category>
-      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
-    </item>
-    <item>
       <title>Expanding the zebrafish Cre toolbox: Endothelial drivers, germline recombination, and integrating CRISPR for somatic mosaicism.</title>
       <link>https://europepmc.org/article/MED/43129955</link>
       <guid isPermaLink="false">expanding-the-zebrafish-cre-toolbox-endothelial-drivers-germline-recom-ac0f553d</guid>
@@ -286,15 +277,6 @@
       <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. enhancer–promoter communication을 구조와 전사 활성의 관점에서 함께 해석할 수 있다.</description>
     </item>
     <item>
-      <title>Developmental Human-Relevant PFAS Exposure Reprograms Spermatogonial Stem Cell Fate via PI3K-FOXO1 Signaling to Impair Lifelong Male Fertility.</title>
-      <link>https://europepmc.org/article/MED/43120902</link>
-      <guid isPermaLink="false">developmental-human-relevant-pfas-exposure-reprograms-spermatogonial-s-db80f037</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>ivg-germline, epigenetics, developmental-biology</category>
-      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
-    </item>
-    <item>
       <title>Nucleosome organization defines promoter architecture but does not dictate transcriptional output.</title>
       <link>https://europepmc.org/article/MED/43112842</link>
       <guid isPermaLink="false">nucleosome-organization-defines-promoter-architecture-but-does-not-dic-5b298082</guid>
@@ -311,6 +293,24 @@
       <category>papers</category>
       <category>3d-genome, enhancer-promoter, epigenetics, single-molecule</category>
       <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. enhancer–promoter communication을 구조와 전사 활성의 관점에서 함께 해석할 수 있다.</description>
+    </item>
+    <item>
+      <title>Late germline Cas9 promoters enable efficient sex chromosome shredding in Drosophila melanogaster</title>
+      <link>https://www.biorxiv.org/content/10.64898/2026.12.03.771003v1</link>
+      <guid isPermaLink="false">late-germline-cas9-promoters-enable-efficient-sex-chromosome-shredding-a94932d2</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>crispr-engineering, ivg-germline</category>
+      <description>programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다. PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.</description>
+    </item>
+    <item>
+      <title>hnRNPK cooperates with hnRNPA2B1 to regulate alternative splicing during pachytene progression in male meiosis.</title>
+      <link>https://europepmc.org/article/MED/43131013</link>
+      <guid isPermaLink="false">hnrnpk-cooperates-with-hnrnpa2b1-to-regulate-alternative-splicing-duri-7a83f7da</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>ivg-germline, epigenetics</category>
+      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
     </item>
     <item>
       <title>Cumulus cells are associated with an actin-enriched neck structure and polar-body chromatin stabilisation during mouse oocyte meiosis I.</title>
@@ -340,31 +340,31 @@
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다.</description>
     </item>
     <item>
-      <title>α-Ketoglutarate restores development in vitrified-warmed bovine embryos.</title>
-      <link>https://europepmc.org/article/MED/43131855</link>
-      <guid isPermaLink="false">ketoglutarate-restores-development-in-vitrified-warmed-bovine-embryos-49779a0b</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>developmental-biology, ivg-germline</category>
-      <description>초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다. PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>Abstract Supplement: Basic Science and Pathogenesis.</title>
-      <link>https://europepmc.org/article/MED/43137467</link>
-      <guid isPermaLink="false">abstract-supplement-basic-science-and-pathogenesis-434f9640</guid>
+      <title>Developmental Human-Relevant PFAS Exposure Reprograms Spermatogonial Stem Cell Fate via PI3K-FOXO1 Signaling to Impair Lifelong Male Fertility.</title>
+      <link>https://europepmc.org/article/MED/43120902</link>
+      <guid isPermaLink="false">developmental-human-relevant-pfas-exposure-reprograms-spermatogonial-s-db80f037</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
-      <category>epigenetics, crispr-engineering</category>
-      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다.</description>
+      <category>ivg-germline, epigenetics, developmental-biology</category>
+      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
     </item>
     <item>
-      <title>Non-coding RNAs in cardiac development: Molecular mechanisms and signalling pathway interactions.</title>
-      <link>https://europepmc.org/article/MED/43106080</link>
-      <guid isPermaLink="false">non-coding-rnas-in-cardiac-development-molecular-mechanisms-and-signal-0b1eebc9</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <title>Beyond the mammalian nucleolus-A comparative perspective on nucleolar dynamics in stress and through the life cycle.</title>
+      <link>https://europepmc.org/article/MED/43108915</link>
+      <guid isPermaLink="false">beyond-the-mammalian-nucleolus-a-comparative-perspective-on-nucleolar-f5ebbb15</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
-      <category>epigenetics, ivg-germline, crispr-engineering</category>
-      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.</description>
+      <category>ivg-germline, 3d-genome</category>
+      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
+    </item>
+    <item>
+      <title>EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Us-ing Epigenomic Signal Embeddings.</title>
+      <link>https://europepmc.org/article/MED/43108756</link>
+      <guid isPermaLink="false">epitadformer-a-transformer-based-model-for-high-resolution-tad-boundar-bd5a367f</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>3d-genome, epigenetics</category>
+      <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
     </item>
   </channel>
 </rss>
