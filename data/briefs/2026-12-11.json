@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T20:57:43+09:00",
+  "title": "Research Radar — 2026-12-11",
+  "itemIds": [
+    "stowers-research-scholars",
+    "stanford-biosciences-phd-2027",
+    "janelia-visiting-scientist",
+    "in-situ-chromatin-dynamics-and-hiv-1-nuclear-trafficking-9c707f42",
+    "hoxa9-reinforces-chromatin-boundary-insulation-to-maintain-leukemia-as-a58d8695",
+    "intracellular-remodeling-during-the-oocyte-to-embryo-transition-3d676b90",
+    "arid1a-loss-reshapes-nucleosome-occupancy-to-redistribute-top2a-and-mo-886f3e96",
+    "benchmarking-dna-sequence-models-on-molecular-features-underlying-enha-9e608c4a"
+  ],
+  "counts": {
+    "total": 250,
+    "new72h": 33,
+    "papers": 238,
+    "opportunities": 7,
+    "graduate": 5,
+    "deadlines": 6
+  }
+}
