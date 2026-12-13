@@ -5,7 +5,7 @@
     <link>./</link>
     <description>Personalized papers, conferences and research opportunities, and graduate admissions.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:13:50 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:56:10 +0900</lastBuildDate>
     <item>
       <title>Stowers Research Scholars — international 지원 가능 postbac 연구 프로그램</title>
       <link>https://www.stowers.org/gradschool/research-scholars</link>
@@ -70,15 +70,6 @@
       <description>기존의 mechanics→chromatin 방향뿐 아니라 chromatin state→whole-cell mechanics의 역방향 인과축을 제시한다. LEMD3–H3K9me3–HP1 및 nuclear deformation 프로젝트의 해석 범위를 넓힌다.</description>
     </item>
     <item>
-      <title>RBM46–MEIOC–YTHDC2 complex가 female meiotic initiation을 촉진</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42217413/</link>
-      <guid isPermaLink="false">rbm46-oogenesis-2026</guid>
-      <pubDate>Thu, 20 Aug 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>ivg-germline, developmental-biology</category>
-      <description>PGCLC 이후 정상적인 meiotic entry는 IVG의 핵심 병목이다. transcription factor induction만으로 설명되지 않는 mRNA decay 기반 competence control을 제공한다.</description>
-    </item>
-    <item>
       <title>CSHL Biological Sciences PhD 2027 입학 지원</title>
       <link>https://www.cshl.edu/phd-program/how-to-apply/</link>
       <guid isPermaLink="false">cshl-phd</guid>
@@ -104,6 +95,15 @@
       <category>papers</category>
       <category>3d-genome, cohesin-ctcf, enhancer-promoter</category>
       <description>‘Cohesin은 항상 필요한가’가 아니라 ‘언제 필요한가’를 분리한다. 사용자가 구상하는 3D epi-editor의 개입 시점과 transient structural priming 가설에 직접 연결된다.</description>
+    </item>
+    <item>
+      <title>RBM46–MEIOC–YTHDC2 complex가 female meiotic initiation을 촉진</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42217413/</link>
+      <guid isPermaLink="false">rbm46-oogenesis-2026</guid>
+      <pubDate>Thu, 20 Aug 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>ivg-germline, developmental-biology</category>
+      <description>PGCLC 이후 정상적인 meiotic entry는 IVG의 핵심 병목이다. transcription factor induction만으로 설명되지 않는 mRNA decay 기반 competence control을 제공한다.</description>
     </item>
     <item>
       <title>Epigenome editing이 실제 치료·세포공학 단계로 이동하고 있다</title>
@@ -151,6 +151,33 @@
       <description>advanced imaging, tool development, quantitative biology를 단기 또는 중기 공동연구로 경험할 수 있는 드문 경로다. 단순 인턴 공고보다 host scientist와 구체적 project proposal이 핵심이다.</description>
     </item>
     <item>
+      <title>STAG2-cohesin maintains enhancer coherence</title>
+      <link>https://doi.org/10.64898/2026.12.10.772900</link>
+      <guid isPermaLink="false">stag2-cohesin-maintains-enhancer-coherence-33932d4b</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>cohesin-ctcf, epigenetics</category>
+      <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
+    </item>
+    <item>
+      <title>Data-driven guidelines for high-quality CUT&amp;Tag experiments</title>
+      <link>https://doi.org/10.64898/2026.12.10.773148</link>
+      <guid isPermaLink="false">data-driven-guidelines-for-high-quality-cut-tag-experiments-8671e51b</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>epigenetics, cohesin-ctcf</category>
+      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
+    </item>
+    <item>
+      <title>RNA-binding protein-associated enhancer-promoter RNA interactions link noncoding variants to transcriptional dysregulation.</title>
+      <link>https://europepmc.org/article/MED/43172214</link>
+      <guid isPermaLink="false">rna-binding-protein-associated-enhancer-promoter-rna-interactions-link-6b6ca912</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>enhancer-promoter, 3d-genome</category>
+      <description>enhancer–promoter communication을 구조와 전사 활성의 관점에서 함께 해석할 수 있다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
+    </item>
+    <item>
       <title>Systematic enhancer relocation reveals the impact of genomic context on regulatory activity</title>
       <link>https://doi.org/10.64898/2026.12.10.772896</link>
       <guid isPermaLink="false">systematic-enhancer-relocation-reveals-the-impact-of-genomic-context-o-5fc27eab</guid>
@@ -167,42 +194,6 @@
       <category>papers</category>
       <category>ivg-germline, epigenetics, 3d-genome</category>
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
-    </item>
-    <item>
-      <title>HOXA9 reinforces chromatin boundary insulation to maintain leukemia-associated genome architecture.</title>
-      <link>https://europepmc.org/article/MED/43159479</link>
-      <guid isPermaLink="false">hoxa9-reinforces-chromatin-boundary-insulation-to-maintain-leukemia-as-a58d8695</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>3d-genome, cohesin-ctcf, enhancer-promoter, developmental-biology</category>
-      <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>Intracellular remodeling during the oocyte-to-embryo transition.</title>
-      <link>https://europepmc.org/article/MED/43158172</link>
-      <guid isPermaLink="false">intracellular-remodeling-during-the-oocyte-to-embryo-transition-3d676b90</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>ivg-germline, 3d-genome</category>
-      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>ARID1A loss reshapes nucleosome occupancy to redistribute TOP2A and modulate etoposide sensitivity</title>
-      <link>https://doi.org/10.64898/2026.12.06.771686</link>
-      <guid isPermaLink="false">arid1a-loss-reshapes-nucleosome-occupancy-to-redistribute-top2a-and-mo-886f3e96</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>cohesin-ctcf, epigenetics, single-molecule</category>
-      <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
-    </item>
-    <item>
-      <title>Benchmarking DNA sequence models on molecular features underlying enhancer–promoter communication</title>
-      <link>https://doi.org/10.64898/2026.12.06.771727</link>
-      <guid isPermaLink="false">benchmarking-dna-sequence-models-on-molecular-features-underlying-enha-9e608c4a</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>crispr-engineering, cohesin-ctcf, enhancer-promoter</category>
-      <description>programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
     </item>
     <item>
       <title>Mass Spectrometry as a Tool for Exploring the Global Epigenetic Landscape.</title>
@@ -232,6 +223,33 @@
       <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
     </item>
     <item>
+      <title>HOXA9 reinforces chromatin boundary insulation to maintain leukemia-associated genome architecture.</title>
+      <link>https://europepmc.org/article/MED/43159479</link>
+      <guid isPermaLink="false">hoxa9-reinforces-chromatin-boundary-insulation-to-maintain-leukemia-as-a58d8695</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>3d-genome, cohesin-ctcf, enhancer-promoter, developmental-biology</category>
+      <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
+    </item>
+    <item>
+      <title>Intracellular remodeling during the oocyte-to-embryo transition.</title>
+      <link>https://europepmc.org/article/MED/43158172</link>
+      <guid isPermaLink="false">intracellular-remodeling-during-the-oocyte-to-embryo-transition-3d676b90</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>ivg-germline, 3d-genome</category>
+      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
+    </item>
+    <item>
+      <title>ARID1A loss reshapes nucleosome occupancy to redistribute TOP2A and modulate etoposide sensitivity</title>
+      <link>https://doi.org/10.64898/2026.12.06.771686</link>
+      <guid isPermaLink="false">arid1a-loss-reshapes-nucleosome-occupancy-to-redistribute-top2a-and-mo-886f3e96</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>cohesin-ctcf, epigenetics, single-molecule</category>
+      <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
+    </item>
+    <item>
       <title>Systirin mediates meiotic sister chromatid cohesion.</title>
       <link>https://europepmc.org/article/MED/43155203</link>
       <guid isPermaLink="false">systirin-mediates-meiotic-sister-chromatid-cohesion-54544760</guid>
@@ -239,15 +257,6 @@
       <category>papers</category>
       <category>ivg-germline, cohesin-ctcf, developmental-biology</category>
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>Impact of Maternal Overweight or Obesity on Offspring Reproductive Health: Consequences and Mechanisms.</title>
-      <link>https://europepmc.org/article/MED/43152340</link>
-      <guid isPermaLink="false">impact-of-maternal-overweight-or-obesity-on-offspring-reproductive-hea-1549ee1a</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>epigenetics, ivg-germline</category>
-      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.</description>
     </item>
     <item>
       <title>Fine-scale 3D genome rewiring and quantitative enhancer dependence in mouse germline development</title>
@@ -264,7 +273,7 @@
       <guid isPermaLink="false">high-resolution-prediction-and-in-silico-mutagenesis-of-3d-genome-stru-610af571</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
-      <category>3d-genome, ivg-germline, cohesin-ctcf, enhancer-promoter</category>
+      <category>3d-genome, ivg-germline, cohesin-ctcf, developmental-biology</category>
       <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.</description>
     </item>
     <item>
@@ -349,22 +358,13 @@
       <description>programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
     </item>
     <item>
-      <title>IGF-1 and EGF supported biphasic reconstruction of oocyte-cumulus cell contacts improves developmental competence in mouse oocytes</title>
-      <link>https://doi.org/10.21203/rs.3.rs-11795119/v1</link>
-      <guid isPermaLink="false">igf-1-and-egf-supported-biphasic-reconstruction-of-oocyte-cumulus-cell-ba4322d9</guid>
+      <title>Benchmarking DNA sequence models on molecular features underlying enhancer–promoter communication</title>
+      <link>https://doi.org/10.64898/2026.12.06.771727</link>
+      <guid isPermaLink="false">benchmarking-dna-sequence-models-on-molecular-features-underlying-enha-9e608c4a</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
-      <category>ivg-germline, developmental-biology</category>
-      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다.</description>
-    </item>
-    <item>
-      <title>Do environmental stressors alter male reproductive health via common pathological mechanism?</title>
-      <link>https://europepmc.org/article/MED/43155046</link>
-      <guid isPermaLink="false">do-environmental-stressors-alter-male-reproductive-health-via-common-p-99c71a5b</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>ivg-germline, epigenetics</category>
-      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
+      <category>crispr-engineering, cohesin-ctcf</category>
+      <description>programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
     </item>
   </channel>
 </rss>
