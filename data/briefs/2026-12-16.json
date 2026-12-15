@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T01:34:25+09:00",
+  "title": "Research Radar — 2026-12-16",
+  "itemIds": [
+    "stowers-research-scholars",
+    "stanford-biosciences-phd-2027",
+    "janelia-visiting-scientist",
+    "polymorphic-3d-genome-architecture-mediated-by-transposable-elements-i-547606b0",
+    "aging-associated-chromosomal-changes-in-mouse-and-human-primordial-fol-9b7efc86",
+    "rest-ctcf-interaction-regulates-the-gdf15-immune-checkpoint-and-sensit-14f3c0fd",
+    "long-term-cryostorage-of-human-sperm-oocytes-and-embryos-current-evide-30061d10",
+    "stag2-cohesin-maintains-enhancer-coherence-33932d4b"
+  ],
+  "counts": {
+    "total": 250,
+    "new72h": 13,
+    "papers": 238,
+    "opportunities": 7,
+    "graduate": 5,
+    "deadlines": 6
+  }
+}
