@@ -5,7 +5,7 @@
     <link>./</link>
     <description>Personalized papers, conferences and research opportunities, and graduate admissions.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:34:25 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:07:57 +0900</lastBuildDate>
     <item>
       <title>Stowers Research Scholars — international 지원 가능 postbac 연구 프로그램</title>
       <link>https://www.stowers.org/gradschool/research-scholars</link>
@@ -142,6 +142,15 @@
       <description>한국에서 직접 지원하는 사용자는 이번 cycle의 Utah Bioscience를 지원 목록에서 제외해야 한다. 단순 관심도 점수보다 eligibility exclusion을 우선 적용해야 하는 대표 사례다.</description>
     </item>
     <item>
+      <title>Intertwining roles of G4 and R loop in context of epigenetics regulation and loop anchor</title>
+      <link>https://doi.org/10.21203/rs.3.rs-12082234/v1</link>
+      <guid isPermaLink="false">intertwining-roles-of-g4-and-r-loop-in-context-of-epigenetics-regulati-9560e2df</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>3d-genome, epigenetics, developmental-biology</category>
+      <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
+    </item>
+    <item>
       <title>Janelia Visiting Scientist Program — non-US citizen 및 J-1 paperwork 지원</title>
       <link>https://www.janelia.org/you-janelia/visiting-scientists</link>
       <guid isPermaLink="false">janelia-visiting-scientist</guid>
@@ -221,6 +230,15 @@
       <category>papers</category>
       <category>ivg-germline, epigenetics, 3d-genome</category>
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
+    </item>
+    <item>
+      <title>When FACT fails, active genes clump together.</title>
+      <link>https://europepmc.org/article/MED/43187345</link>
+      <guid isPermaLink="false">when-fact-fails-active-genes-clump-together-d5ae4a88</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>epigenetics, 3d-genome</category>
+      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
     </item>
     <item>
       <title>Mitochondrial Replacement Therapy as an Alternative for Mitochondrial Diseases and Oocyte Aging.</title>
@@ -346,24 +364,6 @@
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
       <category>3d-genome, epigenetics</category>
-      <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
-    </item>
-    <item>
-      <title>Architecture, Motor Function, and Regulation of the Smc5/6 Complex.</title>
-      <link>https://europepmc.org/article/MED/43148802</link>
-      <guid isPermaLink="false">architecture-motor-function-and-regulation-of-the-smc5-6-complex-88bb7df9</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>cohesin-ctcf, 3d-genome, single-molecule</category>
-      <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>Mapping non-coding regulatory landscapes and predictive frameworks for functional variant interpretation.</title>
-      <link>https://europepmc.org/article/MED/43148629</link>
-      <guid isPermaLink="false">mapping-non-coding-regulatory-landscapes-and-predictive-frameworks-for-ef23be2f</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>3d-genome, epigenetics, crispr-engineering</category>
       <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
     </item>
   </channel>

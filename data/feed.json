@@ -1067,6 +1067,68 @@
       }
     },
     {
+      "id": "intertwining-roles-of-g4-and-r-loop-in-context-of-epigenetics-regulati-9560e2df",
+      "title": "Intertwining roles of G4 and R loop in context of epigenetics regulation and loop anchor",
+      "titleKo": "Intertwining roles of G4 and R loop in context of epigenetics regulation and loop anchor",
+      "kind": "paper",
+      "section": "papers",
+      "subsection": "paper",
+      "topics": [
+        "3d-genome",
+        "epigenetics",
+        "developmental-biology"
+      ],
+      "source": {
+        "name": "Europe PMC",
+        "type": "index",
+        "authority": 4,
+        "url": "https://doi.org/10.21203/rs.3.rs-12082234/v1"
+      },
+      "publishedAt": "2026-12-15",
+      "deadlineAt": null,
+      "eventStart": null,
+      "eventEnd": null,
+      "location": null,
+      "url": "https://doi.org/10.21203/rs.3.rs-12082234/v1",
+      "doi": "10.21203/rs.3.rs-12082234/v1",
+      "pmid": null,
+      "authors": [
+        "kang e",
+        "KIm m."
+      ],
+      "summary": "Abstract R-loops are three-stranded nucleic acid structures that form during transcription when the nascent RNA anneals to the template DNA strand, displacing the non-template strand. Although initially regarded as transcriptional by-products and threats to genome integrity, R-loops are now recognized as regulators of gene expression that contribute to transcription factor recruitment and RNA polymerase pausing. Guanine-rich sequences favor both R-loop formation and G-quadruplex (G4) folding, suggesting that the two structures may act together. In this study, we re-analyzed publicly available CUT&RUN, RNA-seq, ChIP-seq and Hi-C data from mouse embryonic stem cells to examine the intertwining roles of G4s and R-loops in epigenetic regulation and chromatin loop anchoring. G4 and R-loop peaks overlapped significantly (3,984 shared sites; Fi…",
+      "whyItMatters": "3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.",
+      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
+      "tags": [
+        "3d genome",
+        "three-dimensional genome",
+        "epigenetic",
+        "epigenome",
+        "early embryo",
+        "embryogenesis"
+      ],
+      "access": {
+        "openAccess": false,
+        "fullText": "index-metadata"
+      },
+      "eligibility": null,
+      "verification": {
+        "level": "automated-metadata",
+        "checkedAt": "2026-12-16",
+        "confidence": 0.7,
+        "note": "Machine-filtered metadata; editorial review pending."
+      },
+      "signals": {
+        "baseRelevance": 100,
+        "novelty": 88,
+        "actionability": 62,
+        "authority": 90
+      },
+      "featured": false,
+      "status": "new",
+      "ingestedBy": "europepmc"
+    },
+    {
       "id": "janelia-visiting-scientist",
       "title": "Janelia Visiting Scientist Program",
       "titleKo": "Janelia Visiting Scientist Program — non-US citizen 및 J-1 paperwork 지원",
@@ -1184,7 +1246,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1251,7 +1313,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1336,7 +1398,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1394,7 +1456,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1454,7 +1516,7 @@
         "Koche R",
         "Viny AD."
       ],
-      "summary": "Enhancers are defined by multiple chromatin features, yet whether these function independently or collectively as a unified regulatory state remains unknown. Here, we identify enhancer coherence, a coordinated enhancer state linking chromatin accessibility, histone acetylation, and DNA methylation. Using integrated multiomic profiling across hematopoietic differentiation, we find that loss of the cohesin subunit STAG2 disrupts enhancer coherence despite limited effects on chromosome organization. Enhancer coherence is concentrated in primitive hematopoietic populations, organized into sequence-defined regulatory modules, and preferentially engages stem-cell transcriptional programs. One coherence module links enhancer organization to inflammatory signaling and is sensitive to STAG2 loss, resulting in attenuated IL-1-responsive transcript…",
+      "summary": "Summary Enhancers are defined by multiple chromatin features, yet whether these function independently or collectively as a unified regulatory state remains unknown. Here, we identify enhancer coherence, a coordinated enhancer state linking chromatin accessibility, histone acetylation, and DNA methylation. Using integrated multiomic profiling across hematopoietic differentiation, we find that loss of the cohesin subunit STAG2 disrupts enhancer coherence despite limited effects on chromosome organization. Enhancer coherence is concentrated in primitive hematopoietic populations, organized into sequence-defined regulatory modules, and preferentially engages stem-cell transcriptional programs. One coherence module links enhancer organization to inflammatory signaling and is sensitive to STAG2 loss, resulting in attenuated IL-1-responsive tr…",
       "whyItMatters": "cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.",
       "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
       "tags": [
@@ -1470,12 +1532,12 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
       "signals": {
-        "baseRelevance": 97,
+        "baseRelevance": 100,
         "novelty": 88,
         "actionability": 62,
         "authority": 90
@@ -1531,7 +1593,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1608,7 +1670,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1687,6 +1749,65 @@
       "ingestedBy": "europepmc"
     },
     {
+      "id": "when-fact-fails-active-genes-clump-together-d5ae4a88",
+      "title": "When FACT fails, active genes clump together.",
+      "titleKo": "When FACT fails, active genes clump together.",
+      "kind": "paper",
+      "section": "papers",
+      "subsection": "paper",
+      "topics": [
+        "epigenetics",
+        "3d-genome"
+      ],
+      "source": {
+        "name": "Europe PMC",
+        "type": "index",
+        "authority": 4,
+        "url": "https://europepmc.org/article/MED/43187345"
+      },
+      "publishedAt": "2026-12-14",
+      "deadlineAt": null,
+      "eventStart": null,
+      "eventEnd": null,
+      "location": null,
+      "url": "https://europepmc.org/article/MED/43187345",
+      "doi": "10.1016/j.tcb.2026.12.001",
+      "pmid": "43187345",
+      "authors": [
+        "Jeronimo C",
+        "Robert F."
+      ],
+      "summary": "FAcilitates Chromatin Transcription (FACT) has emerged as a key regulator of nucleosome dynamics during transcription and DNA replication. Frater et al. now extend our understanding of FACT in mammalian cells by linking local chromatin maintenance to higher-order genome architecture and showing that FACT prevents the aberrant aggregation of active genes.",
+      "whyItMatters": "chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.",
+      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
+      "tags": [
+        "epigenetic",
+        "epigenome",
+        "3d genome",
+        "three-dimensional genome"
+      ],
+      "access": {
+        "openAccess": false,
+        "fullText": "index-metadata"
+      },
+      "eligibility": null,
+      "verification": {
+        "level": "automated-metadata",
+        "checkedAt": "2026-12-16",
+        "confidence": 0.7,
+        "note": "Machine-filtered metadata; editorial review pending."
+      },
+      "signals": {
+        "baseRelevance": 88,
+        "novelty": 88,
+        "actionability": 62,
+        "authority": 90
+      },
+      "featured": false,
+      "status": "new",
+      "ingestedBy": "europepmc"
+    },
+    {
       "id": "mitochondrial-replacement-therapy-as-an-alternative-for-mitochondrial-9eef0964",
       "title": "Mitochondrial Replacement Therapy as an Alternative for Mitochondrial Diseases and Oocyte Aging.",
       "titleKo": "Mitochondrial Replacement Therapy as an Alternative for Mitochondrial Diseases and Oocyte Aging.",
@@ -1732,7 +1853,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1792,7 +1913,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1855,7 +1976,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -1899,7 +2020,7 @@
         "Franceschini-Santos VH",
         "van Steensel B."
       ],
-      "summary": "The expression of many mammalian genes depends on distal enhancers. The mechanisms that restrict enhancer activity to specific target genes within complex genomic regions remain poorly understood. Here, we relocated two enhancers to more than one thousand alternative positions within the gene-dense mouse Nanog locus to investigate how enhancer position shapes regulatory outcomes. The resulting high-resolution functional maps reveal that a strong enhancer can activate the Nanog promoter over several tens of kilobases, but in patterns that differ strongly between up- and downstream positions. A different, weaker enhancer yielded a highly similar landscape, as did the use of an alternative promoter reporter. This landscape is largely explained by 3D chromatin contacts as driven by a combination of distance-dependent decay, CTCF binding site…",
+      "summary": "ABSTRACT The expression of many mammalian genes depends on distal enhancers. The mechanisms that restrict enhancer activity to specific target genes within complex genomic regions remain poorly understood. Here, we relocated two enhancers to more than one thousand alternative positions within the gene-dense mouse Nanog locus to investigate how enhancer position shapes regulatory outcomes. The resulting high-resolution functional maps reveal that a strong enhancer can activate the Nanog promoter over several tens of kilobases, but in patterns that differ strongly between up- and downstream positions. A different, weaker enhancer yielded a highly similar landscape, as did the use of an alternative promoter reporter. This landscape is largely explained by 3D chromatin contacts as driven by a combination of distance-dependent decay, CTCF bin…",
       "whyItMatters": "cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.",
       "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
       "tags": [
@@ -1915,7 +2036,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -2981,7 +3102,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -3751,7 +3872,7 @@
         "Mohan S",
         "Handelsman DJ."
       ],
-      "summary": "Some transgender and gender diverse individuals retain a desire for procreation but gender affirming hormone therapy (GAHT) in transgender women (TW) suppresses spermatogenesis. For TW who seek fertility after established GAHT, the potential and time course to recovery of sperm if GAHT is suspended is not well understood. To assess the rate and time course of recovery of spermatogenesis in TW after GAHT. PubMed, Embase, Web of Science and Google Scholar databases were reviewed. Studies in TW on GAHT withheld for at least 4 weeks were included; 8 studies of ejaculated sperm and 7 studies of orchidectomy specimens. Main outcomes recorded included median total motile sperm count in ejaculated semen, proportion of TW with sperm suitable for assisted reproductive technologies, time to recovery of spermatogenesis following cessation of GAHT, a…",
+      "summary": "Importance Some transgender and gender diverse individuals retain a desire for procreation but gender affirming hormone therapy (GAHT) in transgender women (TW) suppresses spermatogenesis. For TW who seek fertility after established GAHT, the potential and time course to recovery of sperm if GAHT is suspended is not well understood. Objective To assess the rate and time course of recovery of spermatogenesis in TW after GAHT. Evidence review PubMed, Embase, Web of Science and Google Scholar databases were reviewed. Studies in TW on GAHT withheld for at least 4 weeks were included; 8 studies of ejaculated sperm and 7 studies of orchidectomy specimens. Main outcomes recorded included median total motile sperm count in ejaculated semen, proportion of TW with sperm suitable for assisted reproductive technologies, time to recovery of spermatog…",
       "whyItMatters": "PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 교육·네트워킹·발표 또는 funding 기회로 전환할 수 있는 행동 가능한 공고다.",
       "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
       "tags": [
@@ -3767,7 +3888,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -3827,7 +3948,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -4629,7 +4750,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -5654,7 +5775,7 @@
         "Tzfati Y",
         "Shufaro Y."
       ],
-      "summary": "To evaluate the correlation between telomere length in peripheral blood leukocytes and ovarian granulosa cells and their association with ovarian reserve markers and in vitro fertilization outcome, including oocyte yield and cumulative ongoing pregnancy or live birth rates. Prospective, non-interventional cohort study. Fifty-two women aged 28-38 years undergoing in vitro fertilization for female-factor (isolated or combined with mild male-factor infertility), or unexplained infertility between 2023 and 2026. Women undergoing preimplantation genetic testing or with severe male-factor infertility (total motile sperm count after preparation ≤1.5×106) were excluded. Telomere length in paired peripheral blood leukocytes and ovarian granulosa cells measured by terminal restriction fragment analysis. Correlation between leukocyte and granulosa…",
+      "summary": "Objective To evaluate the correlation between telomere length in peripheral blood leukocytes and ovarian granulosa cells and their association with ovarian reserve markers and in vitro fertilization outcome, including oocyte yield and cumulative ongoing pregnancy or live birth rates. Design Prospective, non-interventional cohort study. Subjects Fifty-two women aged 28-38 years undergoing in vitro fertilization for female-factor (isolated or combined with mild male-factor infertility), or unexplained infertility between 2023 and 2026. Women undergoing preimplantation genetic testing or with severe male-factor infertility (total motile sperm count after preparation ≤1.5×10 6 ) were excluded. Exposure Telomere length in paired peripheral blood leukocytes and ovarian granulosa cells measured by terminal restriction fragment analysis. Main ou…",
       "whyItMatters": "PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다.",
       "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
       "tags": [
@@ -5668,7 +5789,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -5727,7 +5848,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -5788,7 +5909,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -5854,7 +5975,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -5911,7 +6032,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -5972,7 +6093,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -9883,6 +10004,74 @@
       "subsection": "research-experience"
     },
     {
+      "id": "neomorphic-pax3-foxo1-hubs-suppress-myogenic-and-activate-oncogenic-ge-e3bdbfd3",
+      "title": "Neomorphic PAX3::FOXO1 Hubs Suppress Myogenic and Activate Oncogenic Gene Expression in Alveolar Rhabdomyosarcoma",
+      "titleKo": "Neomorphic PAX3::FOXO1 Hubs Suppress Myogenic and Activate Oncogenic Gene Expression in Alveolar Rhabdomyosarcoma",
+      "kind": "paper",
+      "section": "papers",
+      "subsection": "paper",
+      "topics": [
+        "single-molecule",
+        "crispr-engineering"
+      ],
+      "source": {
+        "name": "Europe PMC",
+        "type": "index",
+        "authority": 4,
+        "url": "https://doi.org/10.64898/2026.12.13.772742"
+      },
+      "publishedAt": "2026-12-14",
+      "deadlineAt": null,
+      "eventStart": null,
+      "eventEnd": null,
+      "location": null,
+      "url": "https://doi.org/10.64898/2026.12.13.772742",
+      "doi": "10.64898/2026.12.13.772742",
+      "pmid": null,
+      "authors": [
+        "Zhong Y",
+        "Di Martino M",
+        "LeBlanc CJ",
+        "Guo J",
+        "Maity BK",
+        "Wang T",
+        "Han Q",
+        "Yoshida S",
+        "Staller MV",
+        "Chou T",
+        "Chong S."
+      ],
+      "summary": "The oncogenic fusion transcription factor (TF) PAX3::FOXO1 (P3F) rewires gene expression in alveolar rhabdomyosarcoma (aRMS), but how it exerts opposing effects on myogenic and oncogenic transcriptional programs remains unclear. Here, we investigate the behavior and function of P3F using CRISPR-mediated genome editing, quantitative and single-molecule imaging, chemically inducible phase-separation tools, and functional assays. We show that endogenous P3F forms local high-concentration hubs at its target genes in aRMS cells through multivalent interactions mediated by its intrinsically disordered region (IDR), and that neither parental protein exhibits this hub-forming ability. Endogenous P3F hubs average 117 nm in diameter, preferentially enrich Ser5-phosphorylated RNA polymerase II, and play an important role in transcriptional activati…",
+      "whyItMatters": "정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다. programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다.",
+      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
+      "tags": [
+        "single-molecule",
+        "single molecule",
+        "crispr",
+        "dcas9"
+      ],
+      "access": {
+        "openAccess": false,
+        "fullText": "index-metadata"
+      },
+      "eligibility": null,
+      "verification": {
+        "level": "automated-metadata",
+        "checkedAt": "2026-12-16",
+        "confidence": 0.7,
+        "note": "Machine-filtered metadata; editorial review pending."
+      },
+      "signals": {
+        "baseRelevance": 85,
+        "novelty": 88,
+        "actionability": 62,
+        "authority": 90
+      },
+      "featured": false,
+      "status": "new",
+      "ingestedBy": "europepmc"
+    },
+    {
       "id": "structural-insights-into-the-mechanical-coupling-of-kinesin-3s-0a1938cc",
       "title": "Structural insights into the mechanical coupling of Kinesin-3s",
       "titleKo": "Structural insights into the mechanical coupling of Kinesin-3s",
@@ -9942,7 +10131,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -9999,7 +10188,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -10056,7 +10245,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -13008,7 +13197,7 @@
       "eligibility": null,
       "verification": {
         "level": "automated-metadata",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "confidence": 0.7,
         "note": "Machine-filtered metadata; editorial review pending."
       },
@@ -16133,198 +16322,6 @@
         "epigenome",
         "3d genome",
         "three-dimensional genome"
-      ],
-      "access": {
-        "openAccess": false,
-        "fullText": "index-metadata"
-      },
-      "eligibility": null,
-      "verification": {
-        "level": "automated-metadata",
-        "checkedAt": "2026-11-04",
-        "confidence": 0.7,
-        "note": "Machine-filtered metadata; editorial review pending."
-      },
-      "signals": {
-        "baseRelevance": 100,
-        "novelty": 88,
-        "actionability": 62,
-        "authority": 90
-      },
-      "featured": false,
-      "status": "new",
-      "ingestedBy": "europepmc"
-    },
-    {
-      "id": "chai-net-learns-a-regulatory-code-for-chromatin-co-accessibility-a174b855",
-      "title": "ChAI-Net learns a regulatory code for chromatin co-accessibility",
-      "titleKo": "ChAI-Net learns a regulatory code for chromatin co-accessibility",
-      "kind": "paper",
-      "section": "papers",
-      "subsection": "paper",
-      "topics": [
-        "single-molecule",
-        "cohesin-ctcf",
-        "epigenetics",
-        "developmental-biology"
-      ],
-      "source": {
-        "name": "Europe PMC",
-        "type": "index",
-        "authority": 4,
-        "url": "https://doi.org/10.64898/2026.10.29.762938"
-      },
-      "publishedAt": "2026-10-31",
-      "deadlineAt": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "location": null,
-      "url": "https://doi.org/10.64898/2026.10.29.762938",
-      "doi": "10.64898/2026.10.29.762938",
-      "pmid": null,
-      "authors": [
-        "Lee J",
-        "Zhang K",
-        "Shurberg E",
-        "Ramani VS",
-        "Pollard KS."
-      ],
-      "summary": "The regulation of chromatin accessibility is critical for cell function and identity. Advances in single-molecule long-read footprinting have enabled near-nucleotide-resolution readout of chromatin fiber organization, capturing both coordination of transcription factor (TF) binding and variation in nucleosome positioning previously obscured by bulk methods. Here we combine this technique with deep learning to study how protein-DNA interactions are coordinated within different types of cis-regulatory elements in mouse embryonic stem cells. First, we quantify the frequency with which pairs of positions are simultaneously accessible on individual molecules. Then, we train ChAI-Net, a neural network that predicts these locus-specific chromatin co-accessibility maps from the underlying DNA sequence. Through model interpretation and in silico…",
-      "whyItMatters": "정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.",
-      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
-      "tags": [
-        "single-molecule",
-        "single molecule",
-        "cohesin",
-        "ctcf",
-        "epigenetic",
-        "epigenome"
-      ],
-      "access": {
-        "openAccess": false,
-        "fullText": "index-metadata"
-      },
-      "eligibility": null,
-      "verification": {
-        "level": "automated-metadata",
-        "checkedAt": "2026-11-04",
-        "confidence": 0.7,
-        "note": "Machine-filtered metadata; editorial review pending."
-      },
-      "signals": {
-        "baseRelevance": 100,
-        "novelty": 88,
-        "actionability": 62,
-        "authority": 90
-      },
-      "featured": false,
-      "status": "new",
-      "ingestedBy": "europepmc"
-    },
-    {
-      "id": "pds5a-and-top2b-cooperate-for-chromatin-recruitment-via-ctcf-dd565cea",
-      "title": "PDS5A and TOP2B cooperate for chromatin recruitment via CTCF.",
-      "titleKo": "PDS5A and TOP2B cooperate for chromatin recruitment via CTCF.",
-      "kind": "paper",
-      "section": "papers",
-      "subsection": "paper",
-      "topics": [
-        "cohesin-ctcf",
-        "3d-genome"
-      ],
-      "source": {
-        "name": "Europe PMC",
-        "type": "index",
-        "authority": 4,
-        "url": "https://europepmc.org/article/MED/42962015"
-      },
-      "publishedAt": "2026-10-30",
-      "deadlineAt": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "location": null,
-      "url": "https://europepmc.org/article/MED/42962015",
-      "doi": "10.1126/sciadv.aeg2830",
-      "pmid": "42962015",
-      "authors": [
-        "Gonzalez-Buendia E",
-        "Ortabozkoyun H",
-        "Reinberg D."
-      ],
-      "summary": "PDS5A, a cohesin regulatory subunit, and topoisomerase IIB (TOP2B), an enzyme resolving DNA topological problems, interact with CTCF and regulate transcription and genome organization. We ascertained that PDS5A and TOP2B are recruited to CTCF-bound chromatin cooperatively and that catalytically active TOP2B increases PDS5A occupancy genome wide. Notably, the amino-terminal 95 to 116 amino acids of CTCF interacts with PDS5A, giving rise to CTCF-PDS5A-TOP2B interaction in vitro and to PDS5A chromatin enrichment via active TOP2B in vivo. PDS5A-TOP2B function together in moderating the resultant gene expression and genome organization. Loss of CTCF (95 to 116 amino acids) led to dysregulated gene expression and mildly reduced chromatin loops. In gliomas, PDS5A and TOP2B expression levels vary, but correlate, contributing to distinctive gene…",
-      "whyItMatters": "cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.",
-      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
-      "tags": [
-        "cohesin",
-        "ctcf",
-        "3d genome",
-        "three-dimensional genome"
-      ],
-      "access": {
-        "openAccess": true,
-        "fullText": "index-metadata"
-      },
-      "eligibility": null,
-      "verification": {
-        "level": "automated-metadata",
-        "checkedAt": "2026-11-04",
-        "confidence": 0.7,
-        "note": "Machine-filtered metadata; editorial review pending."
-      },
-      "signals": {
-        "baseRelevance": 100,
-        "novelty": 88,
-        "actionability": 62,
-        "authority": 90
-      },
-      "featured": false,
-      "status": "new",
-      "ingestedBy": "europepmc"
-    },
-    {
-      "id": "ctcf-contributes-with-satellite-and-satellite-2-expression-in-cancer-c-79c44ba1",
-      "title": "CTCF contributes with α-satellite and satellite 2 expression in cancer cells: implications for centromeric chromatin organisation.",
-      "titleKo": "CTCF contributes with α-satellite and satellite 2 expression in cancer cells: implications for centromeric chromatin organisation.",
-      "kind": "paper",
-      "section": "papers",
-      "subsection": "paper",
-      "topics": [
-        "cohesin-ctcf",
-        "epigenetics"
-      ],
-      "source": {
-        "name": "Europe PMC",
-        "type": "index",
-        "authority": 4,
-        "url": "https://europepmc.org/article/MED/42960724"
-      },
-      "publishedAt": "2026-10-30",
-      "deadlineAt": null,
-      "eventStart": null,
-      "eventEnd": null,
-      "location": null,
-      "url": "https://europepmc.org/article/MED/42960724",
-      "doi": "10.1080/17501911.2026.2751852",
-      "pmid": "42960724",
-      "authors": [
-        "Del Castillo Falconi VM",
-        "Soto-Reyes Solis E",
-        "Castillo-González M",
-        "Ochoa C",
-        "Silva Díaz VG",
-        "Delgado-Arzate AL",
-        "Herrera LA",
-        "Díaz-Chávez J",
-        "González-Barrios R."
-      ],
-      "summary": "Background The centromeric and pericentromeric regions of chromosomes are essential for genome stability. Beyond their structural role, noncoding RNAs (ncRNAs) transcribed from these regions have been implicated in kinetochore assembly. In cancer, reduced centromeric heterochromatin and deregulated ncRNA expression have been associated with chromosome instability. Research design and methods Centromeric and pericentromeric ncRNA expression was compared between the non-transformed WI-38 cell line and the colorectal cancer cell line HCT116. CTCF and H3K9me3 occupancy were evaluated by chromatin immunoprecipitation. Cells were treated with Trichostatin A (TSA), and CTCF function was assessed by pharmacological inhibition and shRNA-mediated depletion. Results Cancer cells exhibited elevated ncRNA levels, accompanied by reduced H3K9me3 enrich…",
-      "whyItMatters": "cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.",
-      "recommendedAction": "초록과 핵심 Figure를 먼저 확인하고, 주장–실험–대안 설명을 3단 구조로 기록한다.",
-      "tags": [
-        "cohesin",
-        "ctcf",
-        "epigenetic",
-        "epigenome"
       ],
       "access": {
         "openAccess": false,
