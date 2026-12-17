@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T19:07:57+09:00",
+  "generatedAt": "2026-12-17T12:07:09+09:00",
   "sources": [
     {
       "id": "curated",
       "label": "Curated editorial layer",
       "status": "healthy",
-      "lastSuccess": "2026-12-16T19:07:57+09:00",
+      "lastSuccess": "2026-12-17T12:07:09+09:00",
       "latencyMs": 0,
       "items": 30,
       "message": "Editorial records have deduplication priority over automated metadata."
@@ -13,27 +13,27 @@
     {
       "id": "europepmc",
       "label": "Europe PMC",
-      "status": "healthy",
-      "lastSuccess": "2026-12-16T19:07:57+09:00",
-      "latencyMs": 1796,
-      "items": 37,
-      "message": "Received 110; retained 37 after relevance filtering."
+      "status": "error",
+      "lastSuccess": null,
+      "latencyMs": null,
+      "items": 0,
+      "message": "HTTPError: HTTP Error 503: "
     },
     {
       "id": "biorxiv",
       "label": "bioRxiv",
       "status": "healthy",
-      "lastSuccess": "2026-12-16T19:07:57+09:00",
-      "latencyMs": 4300,
-      "items": 0,
-      "message": "Received 30; retained 0 after relevance filtering."
+      "lastSuccess": "2026-12-17T12:07:09+09:00",
+      "latencyMs": 9012,
+      "items": 8,
+      "message": "Received 30; retained 8 after relevance filtering."
     },
     {
       "id": "nih-rss",
       "label": "NIH Guide RSS",
       "status": "healthy",
-      "lastSuccess": "2026-12-16T19:07:57+09:00",
-      "latencyMs": 148,
+      "lastSuccess": "2026-12-17T12:07:09+09:00",
+      "latencyMs": 157,
       "items": 0,
       "message": "Received 1; retained 0 after relevance filtering."
     },
@@ -41,8 +41,8 @@
       "id": "page-watch",
       "label": "Curated programme page-watch",
       "status": "healthy",
-      "lastSuccess": "2026-12-16T19:07:57+09:00",
-      "latencyMs": 6910,
+      "lastSuccess": "2026-12-17T12:07:09+09:00",
+      "latencyMs": 4128,
       "items": 9,
       "message": "Checked 10 pages; 1 change/error flags added."
     }
