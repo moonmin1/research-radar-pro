@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T10:57:26+09:00",
+  "title": "Research Radar — 2026-12-19",
+  "itemIds": [
+    "stowers-research-scholars",
+    "stanford-biosciences-phd-2027",
+    "janelia-visiting-scientist",
+    "protocol-for-chromatin-fiber-assembly-with-mecp2-and-methylated-dna-in-a77abff8",
+    "a-developmentally-regulated-long-range-enhancer-promoter-contact-media-ef15cb6e",
+    "losing-your-cap-a-checkpoint-on-cohesins-6861d18a",
+    "cohesion-establishment-by-ctcf-and-mcm3-8e7b84aa",
+    "mechanism-of-wapl-driven-cohesin-release-and-regulation-by-cellular-li-9c44585b"
+  ],
+  "counts": {
+    "total": 250,
+    "new72h": 28,
+    "papers": 238,
+    "opportunities": 7,
+    "graduate": 5,
+    "deadlines": 6
+  }
+}
