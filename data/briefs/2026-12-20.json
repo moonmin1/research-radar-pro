@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T10:44:34+09:00",
+  "title": "Research Radar — 2026-12-20",
+  "itemIds": [
+    "stowers-research-scholars",
+    "stanford-biosciences-phd-2027",
+    "janelia-visiting-scientist",
+    "dna-looping-reveals-a-sliding-inch-worm-mechanism-for-dimeric-uvrd-fam-ff636074",
+    "protocol-for-chromatin-fiber-assembly-with-mecp2-and-methylated-dna-in-a77abff8",
+    "a-developmentally-regulated-long-range-enhancer-promoter-contact-media-ef15cb6e",
+    "losing-your-cap-a-checkpoint-on-cohesins-6861d18a",
+    "testis-somatic-cell-gene-regulatory-networks-underlie-feedback-respons-81ed73fb"
+  ],
+  "counts": {
+    "total": 250,
+    "new72h": 17,
+    "papers": 238,
+    "opportunities": 7,
+    "graduate": 5,
+    "deadlines": 6
+  }
+}
