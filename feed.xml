@@ -5,7 +5,7 @@
     <link>./</link>
     <description>Personalized papers, conferences and research opportunities, and graduate admissions.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:44:32 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:12:00 +0900</lastBuildDate>
     <item>
       <title>Stowers Research Scholars — international 지원 가능 postbac 연구 프로그램</title>
       <link>https://www.stowers.org/gradschool/research-scholars</link>
@@ -151,6 +151,33 @@
       <description>advanced imaging, tool development, quantitative biology를 단기 또는 중기 공동연구로 경험할 수 있는 드문 경로다. 단순 인턴 공고보다 host scientist와 구체적 project proposal이 핵심이다.</description>
     </item>
     <item>
+      <title>Effects of fatty acid supplementation in vitrification and/or warming solutions on post-warming survival of mouse oocytes and subsequent blastocyst formation.</title>
+      <link>https://europepmc.org/article/MED/43223226</link>
+      <guid isPermaLink="false">effects-of-fatty-acid-supplementation-in-vitrification-and-or-warming-eab5a7f1</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>ivg-germline, developmental-biology</category>
+      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다.</description>
+    </item>
+    <item>
+      <title>Euchromatin and Heterochromatin Distribution Patterns in MIMM</title>
+      <link>https://doi.org/10.21203/rs.3.rs-11985508/v1</link>
+      <guid isPermaLink="false">euchromatin-and-heterochromatin-distribution-patterns-in-mimm-130b25f4</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>epigenetics, 3d-genome</category>
+      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
+    </item>
+    <item>
+      <title>Optimized detection of germline RNAs by single-molecule inexpensive FISH in whole-mount C. elegans larvae.</title>
+      <link>https://doi.org/10.64898/2026.12.18.774865</link>
+      <guid isPermaLink="false">optimized-detection-of-germline-rnas-by-single-molecule-inexpensive-fi-fab4a527</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>ivg-germline, single-molecule</category>
+      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다.</description>
+    </item>
+    <item>
       <title>Centromere drive: evolutionary signals in female meiosis await translation in reproductive medicine.</title>
       <link>https://europepmc.org/article/MED/43215980</link>
       <guid isPermaLink="false">centromere-drive-evolutionary-signals-in-female-meiosis-await-translat-84c029d3</guid>
@@ -223,31 +250,13 @@
       <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
     </item>
     <item>
-      <title>Cohesion establishment by CTCF and MCM3.</title>
-      <link>https://europepmc.org/article/MED/43199589</link>
-      <guid isPermaLink="false">cohesion-establishment-by-ctcf-and-mcm3-8e7b84aa</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <title>Lipid droplets act as mechanical stressors that drive nuclear rupture and cell death in FPLD2 adipocytes.</title>
+      <link>https://europepmc.org/article/MED/43223231</link>
+      <guid isPermaLink="false">lipid-droplets-act-as-mechanical-stressors-that-drive-nuclear-rupture-a2522789</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
-      <category>cohesin-ctcf, 3d-genome</category>
-      <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>Mechanism of WAPL-driven cohesin release and regulation by cellular ligands.</title>
-      <link>https://europepmc.org/article/MED/43199588</link>
-      <guid isPermaLink="false">mechanism-of-wapl-driven-cohesin-release-and-regulation-by-cellular-li-9c44585b</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>cohesin-ctcf, 3d-genome, ivg-germline</category>
-      <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>Structural Backbones of Higher-Order Chromatin Architecture</title>
-      <link>https://doi.org/10.64898/2026.12.15.773462</link>
-      <guid isPermaLink="false">structural-backbones-of-higher-order-chromatin-architecture-75f83547</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>3d-genome, cohesin-ctcf, developmental-biology</category>
-      <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
+      <category>mechanobiology, 3d-genome</category>
+      <description>nuclear mechanics와 chromatin organization 사이의 양방향 인과관계를 검토하는 데 유용하다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
     </item>
     <item>
       <title>Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells.</title>
@@ -257,15 +266,6 @@
       <category>papers</category>
       <category>ivg-germline, epigenetics</category>
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
-    </item>
-    <item>
-      <title>Gonadal PIP-seq reveals genes with enriched expression during germ cell development and sexual differentiation in sea lamprey (Petromyzon marinus Linnaeus).</title>
-      <link>https://europepmc.org/article/MED/43070185</link>
-      <guid isPermaLink="false">gonadal-pip-seq-reveals-genes-with-enriched-expression-during-germ-cel-c13e5d52</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>ivg-germline, developmental-biology</category>
-      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다.</description>
     </item>
     <item>
       <title>Epigenetic regulation in post-cardiac arrest syndrome: mechanisms, biomarkers, and translational prospects - a narrative review.</title>
@@ -293,6 +293,33 @@
       <category>papers</category>
       <category>ivg-germline, cohesin-ctcf</category>
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
+    </item>
+    <item>
+      <title>Cohesion establishment by CTCF and MCM3.</title>
+      <link>https://europepmc.org/article/MED/43199589</link>
+      <guid isPermaLink="false">cohesion-establishment-by-ctcf-and-mcm3-8e7b84aa</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>cohesin-ctcf, 3d-genome</category>
+      <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
+    </item>
+    <item>
+      <title>Mechanism of WAPL-driven cohesin release and regulation by cellular ligands.</title>
+      <link>https://europepmc.org/article/MED/43199588</link>
+      <guid isPermaLink="false">mechanism-of-wapl-driven-cohesin-release-and-regulation-by-cellular-li-9c44585b</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>cohesin-ctcf, 3d-genome, ivg-germline</category>
+      <description>cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
+    </item>
+    <item>
+      <title>Structural Backbones of Higher-Order Chromatin Architecture</title>
+      <link>https://doi.org/10.64898/2026.12.15.773462</link>
+      <guid isPermaLink="false">structural-backbones-of-higher-order-chromatin-architecture-75f83547</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>3d-genome, cohesin-ctcf, developmental-biology</category>
+      <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
     </item>
     <item>
       <title>Less is more: a short period of sperm-oocyte interaction in invitro fertilization is associated with bovine embryo developmental quality.</title>
@@ -331,39 +358,12 @@
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
     </item>
     <item>
-      <title>Tumor Cells Co-Opt FGFBP2 to Evade Senescence in Lung Squamous Cell Carcinoma.</title>
-      <link>https://europepmc.org/article/MED/43201496</link>
-      <guid isPermaLink="false">tumor-cells-co-opt-fgfbp2-to-evade-senescence-in-lung-squamous-cell-ca-fb7472b7</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>epigenetics, cohesin-ctcf</category>
-      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
-    </item>
-    <item>
       <title>Intertwining roles of G4 and R loop in context of epigenetics regulation and loop anchor</title>
       <link>https://doi.org/10.21203/rs.3.rs-12082234/v1</link>
       <guid isPermaLink="false">intertwining-roles-of-g4-and-r-loop-in-context-of-epigenetics-regulati-9560e2df</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
       <category>3d-genome, epigenetics, developmental-biology</category>
-      <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
-    </item>
-    <item>
-      <title>Lamins and lineage-relevant transcriptional machinery coordinate gene expression in lineage development.</title>
-      <link>https://europepmc.org/article/MED/43191686</link>
-      <guid isPermaLink="false">lamins-and-lineage-relevant-transcriptional-machinery-coordinate-gene-9ad8e50d</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>mechanobiology, 3d-genome, developmental-biology</category>
-      <description>nuclear mechanics와 chromatin organization 사이의 양방향 인과관계를 검토하는 데 유용하다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
-    </item>
-    <item>
-      <title>Polymorphic 3D genome architecture mediated by transposable elements in Drosophila .</title>
-      <link>https://europepmc.org/article/MED/43187429</link>
-      <guid isPermaLink="false">polymorphic-3d-genome-architecture-mediated-by-transposable-elements-i-547606b0</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>3d-genome, epigenetics</category>
       <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
     </item>
   </channel>

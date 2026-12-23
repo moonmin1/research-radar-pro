@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T12:44:32+09:00",
-  "title": "Research Radar — 2026-12-22",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T12:12:00+09:00",
+  "title": "Research Radar — 2026-12-23",
   "itemIds": [
     "stowers-research-scholars",
     "stanford-biosciences-phd-2027",
     "janelia-visiting-scientist",
+    "effects-of-fatty-acid-supplementation-in-vitrification-and-or-warming-eab5a7f1",
+    "euchromatin-and-heterochromatin-distribution-patterns-in-mimm-130b25f4",
+    "optimized-detection-of-germline-rnas-by-single-molecule-inexpensive-fi-fab4a527",
     "centromere-drive-evolutionary-signals-in-female-meiosis-await-translat-84c029d3",
-    "visualizing-the-microtubule-cytoskeleton-in-zebrafish-embryos-and-oocy-8ec52c67",
-    "mammalian-oocytes-matured-under-simulated-microgravity-retain-developm-31f5f3e3",
-    "epigenetic-attenuation-and-tuning-of-gene-expression-on-the-human-inac-fea9600f",
-    "dna-looping-reveals-a-sliding-inch-worm-mechanism-for-dimeric-uvrd-fam-ff636074"
+    "visualizing-the-microtubule-cytoskeleton-in-zebrafish-embryos-and-oocy-8ec52c67"
   ],
   "counts": {
     "total": 250,
-    "new72h": 3,
+    "new72h": 16,
     "papers": 238,
     "opportunities": 7,
     "graduate": 5,
