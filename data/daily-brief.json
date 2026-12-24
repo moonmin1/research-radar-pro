@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T12:12:00+09:00",
-  "title": "Research Radar — 2026-12-23",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T12:04:31+09:00",
+  "title": "Research Radar — 2026-12-24",
   "itemIds": [
     "stowers-research-scholars",
     "stanford-biosciences-phd-2027",
     "janelia-visiting-scientist",
-    "effects-of-fatty-acid-supplementation-in-vitrification-and-or-warming-eab5a7f1",
+    "sequential-bottlenecks-in-bovine-embryo-production-with-sex-sorted-spe-b8071dc9",
+    "fine-tuning-injection-timing-trigger-to-icsi-imsi-intervals-and-embryo-ea85789e",
     "euchromatin-and-heterochromatin-distribution-patterns-in-mimm-130b25f4",
-    "optimized-detection-of-germline-rnas-by-single-molecule-inexpensive-fi-fab4a527",
-    "centromere-drive-evolutionary-signals-in-female-meiosis-await-translat-84c029d3",
-    "visualizing-the-microtubule-cytoskeleton-in-zebrafish-embryos-and-oocy-8ec52c67"
+    "rbpms2-is-essential-for-oocyte-meiotic-maturation-and-female-fertility-56eac6b6",
+    "effects-of-fatty-acid-supplementation-in-vitrification-and-or-warming-eab5a7f1"
   ],
   "counts": {
     "total": 250,
-    "new72h": 16,
+    "new72h": 25,
     "papers": 238,
     "opportunities": 7,
     "graduate": 5,
