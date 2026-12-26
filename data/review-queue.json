@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:56:26+09:00",
+  "generatedAt": "2026-12-26T11:49:45+09:00",
   "items": [
     {
       "id": "watch-error-stowers-scholars-2026-08-23",
@@ -2568,6 +2568,19 @@
       ],
       "section": "opportunities",
       "detectedAt": "2026-12-25T12:00:53+09:00",
+      "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
+      "status": "check-failed"
+    },
+    {
+      "id": "watch-error-stowers-scholars-2026-12-26",
+      "pageId": "stowers-scholars",
+      "name": "Stowers Research Scholars",
+      "url": "https://www.stowers.org/gradschool/research-scholars",
+      "topics": [
+        "us-opportunity"
+      ],
+      "section": "opportunities",
+      "detectedAt": "2026-12-26T11:49:51+09:00",
       "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
       "status": "check-failed"
     }
