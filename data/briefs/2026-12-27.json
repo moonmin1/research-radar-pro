@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T11:21:48+09:00",
+  "title": "Research Radar — 2026-12-27",
+  "itemIds": [
+    "stowers-research-scholars",
+    "stanford-biosciences-phd-2027",
+    "caenorhabditis-elegans-form-sexually-dimorphic-germ-granules-during-me-f4403558",
+    "janelia-visiting-scientist",
+    "effects-of-growth-hormone-on-in-vitro-fertilization-embryo-transfer-ou-42dc540d",
+    "sequential-bottlenecks-in-bovine-embryo-production-with-sex-sorted-spe-b8071dc9",
+    "fine-tuning-injection-timing-trigger-to-icsi-imsi-intervals-and-embryo-ea85789e",
+    "euchromatin-and-heterochromatin-distribution-patterns-in-mimm-130b25f4"
+  ],
+  "counts": {
+    "total": 250,
+    "new72h": 3,
+    "papers": 238,
+    "opportunities": 7,
+    "graduate": 5,
+    "deadlines": 6
+  }
+}
