@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T11:21:48+09:00",
+  "generatedAt": "2026-12-28T11:43:59+09:00",
   "sources": [
     {
       "id": "curated",
       "label": "Curated editorial layer",
       "status": "healthy",
-      "lastSuccess": "2026-12-27T11:21:48+09:00",
+      "lastSuccess": "2026-12-28T11:43:59+09:00",
       "latencyMs": 0,
       "items": 30,
       "message": "Editorial records have deduplication priority over automated metadata."
@@ -14,26 +14,26 @@
       "id": "europepmc",
       "label": "Europe PMC",
       "status": "healthy",
-      "lastSuccess": "2026-12-27T11:21:48+09:00",
-      "latencyMs": 1566,
-      "items": 29,
-      "message": "Received 68; retained 29 after relevance filtering."
+      "lastSuccess": "2026-12-28T11:43:59+09:00",
+      "latencyMs": 1540,
+      "items": 24,
+      "message": "Received 49; retained 24 after relevance filtering."
     },
     {
       "id": "biorxiv",
       "label": "bioRxiv",
       "status": "healthy",
-      "lastSuccess": "2026-12-27T11:21:48+09:00",
-      "latencyMs": 849,
-      "items": 0,
-      "message": "Received 30; retained 0 after relevance filtering."
+      "lastSuccess": "2026-12-28T11:43:59+09:00",
+      "latencyMs": 6072,
+      "items": 2,
+      "message": "Received 30; retained 2 after relevance filtering."
     },
     {
       "id": "nih-rss",
       "label": "NIH Guide RSS",
       "status": "healthy",
-      "lastSuccess": "2026-12-27T11:21:48+09:00",
-      "latencyMs": 237,
+      "lastSuccess": "2026-12-28T11:43:59+09:00",
+      "latencyMs": 197,
       "items": 0,
       "message": "Received 4; retained 0 after relevance filtering."
     },
@@ -41,8 +41,8 @@
       "id": "page-watch",
       "label": "Curated programme page-watch",
       "status": "healthy",
-      "lastSuccess": "2026-12-27T11:21:48+09:00",
-      "latencyMs": 4828,
+      "lastSuccess": "2026-12-28T11:43:59+09:00",
+      "latencyMs": 5407,
       "items": 9,
       "message": "Checked 10 pages; 1 change/error flags added."
     }
