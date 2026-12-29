@@ -5,7 +5,7 @@
     <link>./</link>
     <description>Personalized papers, conferences and research opportunities, and graduate admissions.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:43:59 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:35:30 +0900</lastBuildDate>
     <item>
       <title>Stowers Research Scholars — international 지원 가능 postbac 연구 프로그램</title>
       <link>https://www.stowers.org/gradschool/research-scholars</link>
@@ -214,15 +214,6 @@
       <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
     </item>
     <item>
-      <title>Optimized detection of germline RNAs by single-molecule inexpensive FISH in whole-mount C. elegans larvae.</title>
-      <link>https://doi.org/10.64898/2026.12.18.774865</link>
-      <guid isPermaLink="false">optimized-detection-of-germline-rnas-by-single-molecule-inexpensive-fi-fab4a527</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
-      <category>papers</category>
-      <category>ivg-germline, single-molecule</category>
-      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다.</description>
-    </item>
-    <item>
       <title>Environmental phenol exposure and IVF outcomes among women undergoing in vitro fertilization: A repeated measurement analysis.</title>
       <link>https://europepmc.org/article/MED/43205751</link>
       <guid isPermaLink="false">environmental-phenol-exposure-and-ivf-outcomes-among-women-undergoing-c984dde8</guid>
@@ -241,13 +232,13 @@
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 초기 발생의 lineage specification과 chromatin-state 전환을 연결해 볼 수 있다.</description>
     </item>
     <item>
-      <title>Lipid droplets act as mechanical stressors that drive nuclear rupture and cell death in FPLD2 adipocytes.</title>
-      <link>https://europepmc.org/article/MED/43223231</link>
-      <guid isPermaLink="false">lipid-droplets-act-as-mechanical-stressors-that-drive-nuclear-rupture-a2522789</guid>
+      <title>Optimized detection of germline RNAs by single-molecule inexpensive FISH in whole-mount C. elegans larvae.</title>
+      <link>https://doi.org/10.64898/2026.12.18.774865</link>
+      <guid isPermaLink="false">optimized-detection-of-germline-rnas-by-single-molecule-inexpensive-fi-fab4a527</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
-      <category>mechanobiology, 3d-genome</category>
-      <description>nuclear mechanics와 chromatin organization 사이의 양방향 인과관계를 검토하는 데 유용하다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
+      <category>ivg-germline, single-molecule</category>
+      <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. 정제 단백질·defined chromatin·single-molecule imaging 기반 실험 설계의 benchmark가 된다.</description>
     </item>
     <item>
       <title>Centromere drive: evolutionary signals in female meiosis await translation in reproductive medicine.</title>
@@ -349,13 +340,13 @@
       <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. cohesin loading·loop extrusion·CTCF barrier의 인과기전을 검토하는 데 직접 연결된다.</description>
     </item>
     <item>
-      <title>Intertwining roles of G4 and R loop in context of epigenetics regulation and loop anchor</title>
-      <link>https://doi.org/10.21203/rs.3.rs-12082234/v1</link>
-      <guid isPermaLink="false">intertwining-roles-of-g4-and-r-loop-in-context-of-epigenetics-regulati-9560e2df</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <title>Lipid droplets act as mechanical stressors that drive nuclear rupture and cell death in FPLD2 adipocytes.</title>
+      <link>https://europepmc.org/article/MED/43223231</link>
+      <guid isPermaLink="false">lipid-droplets-act-as-mechanical-stressors-that-drive-nuclear-rupture-a2522789</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
       <category>papers</category>
-      <category>3d-genome, epigenetics, developmental-biology</category>
-      <description>3D genome folding의 원리와 contact-domain 해석에 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
+      <category>mechanobiology, 3d-genome</category>
+      <description>nuclear mechanics와 chromatin organization 사이의 양방향 인과관계를 검토하는 데 유용하다. 3D genome folding의 원리와 contact-domain 해석에 직접 연결된다.</description>
     </item>
     <item>
       <title>Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells.</title>
@@ -365,6 +356,15 @@
       <category>papers</category>
       <category>ivg-germline, epigenetics</category>
       <description>PGCLC 이후 meiosis·gamete maturation이라는 IVG 병목을 이해하는 데 직접 연결된다. chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다.</description>
+    </item>
+    <item>
+      <title>PNLDC1 deadenylase affects translational rate and cell proliferation in mESCs.</title>
+      <link>https://europepmc.org/article/MED/42855306</link>
+      <guid isPermaLink="false">pnldc1-deadenylase-affects-translational-rate-and-cell-proliferation-i-bd3a8d3c</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <category>papers</category>
+      <category>epigenetics, crispr-engineering, ivg-germline</category>
+      <description>chromatin state, epigenetic memory, 또는 epigenome engineering의 기전적 근거가 될 수 있다. programmable chromatin 또는 3D epigenome editor 설계·검증에 응용할 수 있다.</description>
     </item>
   </channel>
 </rss>
