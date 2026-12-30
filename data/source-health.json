@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T13:35:30+09:00",
+  "generatedAt": "2026-12-30T12:20:52+09:00",
   "sources": [
     {
       "id": "curated",
       "label": "Curated editorial layer",
       "status": "healthy",
-      "lastSuccess": "2026-12-29T13:35:30+09:00",
+      "lastSuccess": "2026-12-30T12:20:52+09:00",
       "latencyMs": 0,
       "items": 30,
       "message": "Editorial records have deduplication priority over automated metadata."
@@ -13,18 +13,18 @@
     {
       "id": "europepmc",
       "label": "Europe PMC",
-      "status": "healthy",
-      "lastSuccess": "2026-12-29T13:35:30+09:00",
-      "latencyMs": 1363,
-      "items": 8,
-      "message": "Received 25; retained 8 after relevance filtering."
+      "status": "error",
+      "lastSuccess": null,
+      "latencyMs": null,
+      "items": 0,
+      "message": "TypeError: sequence item 4: expected str instance, NoneType found"
     },
     {
       "id": "biorxiv",
       "label": "bioRxiv",
       "status": "healthy",
-      "lastSuccess": "2026-12-29T13:35:30+09:00",
-      "latencyMs": 2779,
+      "lastSuccess": "2026-12-30T12:20:52+09:00",
+      "latencyMs": 3212,
       "items": 1,
       "message": "Received 30; retained 1 after relevance filtering."
     },
@@ -32,8 +32,8 @@
       "id": "nih-rss",
       "label": "NIH Guide RSS",
       "status": "healthy",
-      "lastSuccess": "2026-12-29T13:35:30+09:00",
-      "latencyMs": 42,
+      "lastSuccess": "2026-12-30T12:20:52+09:00",
+      "latencyMs": 188,
       "items": 0,
       "message": "Received 4; retained 0 after relevance filtering."
     },
@@ -41,8 +41,8 @@
       "id": "page-watch",
       "label": "Curated programme page-watch",
       "status": "healthy",
-      "lastSuccess": "2026-12-29T13:35:30+09:00",
-      "latencyMs": 2964,
+      "lastSuccess": "2026-12-30T12:20:52+09:00",
+      "latencyMs": 5996,
       "items": 9,
       "message": "Checked 10 pages; 1 change/error flags added."
     }
