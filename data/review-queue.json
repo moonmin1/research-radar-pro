@@ -1,19 +1,6 @@
 {
-  "generatedAt": "2026-12-31T12:30:18+09:00",
+  "generatedAt": "2027-01-01T12:38:13+09:00",
   "items": [
-    {
-      "id": "watch-error-stowers-scholars-2026-08-23",
-      "pageId": "stowers-scholars",
-      "name": "Stowers Research Scholars",
-      "url": "https://www.stowers.org/gradschool/research-scholars",
-      "topics": [
-        "us-opportunity"
-      ],
-      "section": "opportunities",
-      "detectedAt": "2026-08-23T14:49:39+09:00",
-      "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
-      "status": "check-failed"
-    },
     {
       "id": "watch-error-stowers-scholars-2026-08-24",
       "pageId": "stowers-scholars",
@@ -2659,6 +2646,45 @@
       ],
       "section": "opportunities",
       "detectedAt": "2026-12-31T12:30:22+09:00",
+      "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
+      "status": "check-failed"
+    },
+    {
+      "id": "watch-rockefeller-phd-2027-01-01",
+      "pageId": "rockefeller-phd",
+      "name": "Rockefeller Graduate Admissions",
+      "url": "https://www.rockefeller.edu/education-and-training/graduate-program-in-bioscience/admissions/",
+      "topics": [
+        "us-opportunity"
+      ],
+      "section": "graduate",
+      "detectedAt": "2027-01-01T12:38:25+09:00",
+      "reason": "Visible page content hash changed; editorial review required.",
+      "status": "needs-review"
+    },
+    {
+      "id": "watch-rockefeller-surf-2027-01-01",
+      "pageId": "rockefeller-surf",
+      "name": "Rockefeller SURF",
+      "url": "https://www.rockefeller.edu/education-and-training/surf/application-information/",
+      "topics": [
+        "us-opportunity"
+      ],
+      "section": "opportunities",
+      "detectedAt": "2027-01-01T12:38:26+09:00",
+      "reason": "Visible page content hash changed; editorial review required.",
+      "status": "needs-review"
+    },
+    {
+      "id": "watch-error-stowers-scholars-2027-01-01",
+      "pageId": "stowers-scholars",
+      "name": "Stowers Research Scholars",
+      "url": "https://www.stowers.org/gradschool/research-scholars",
+      "topics": [
+        "us-opportunity"
+      ],
+      "section": "opportunities",
+      "detectedAt": "2027-01-01T12:38:26+09:00",
       "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
       "status": "check-failed"
     }
