@@ -1,32 +1,6 @@
 {
-  "generatedAt": "2027-01-01T12:38:13+09:00",
+  "generatedAt": "2027-01-02T12:13:09+09:00",
   "items": [
-    {
-      "id": "watch-error-stowers-scholars-2026-08-24",
-      "pageId": "stowers-scholars",
-      "name": "Stowers Research Scholars",
-      "url": "https://www.stowers.org/gradschool/research-scholars",
-      "topics": [
-        "us-opportunity"
-      ],
-      "section": "opportunities",
-      "detectedAt": "2026-08-24T08:26:35+09:00",
-      "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
-      "status": "check-failed"
-    },
-    {
-      "id": "watch-error-stowers-scholars-2026-08-25",
-      "pageId": "stowers-scholars",
-      "name": "Stowers Research Scholars",
-      "url": "https://www.stowers.org/gradschool/research-scholars",
-      "topics": [
-        "us-opportunity"
-      ],
-      "section": "opportunities",
-      "detectedAt": "2026-08-25T08:26:31+09:00",
-      "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
-      "status": "check-failed"
-    },
     {
       "id": "watch-error-stowers-scholars-2026-08-26",
       "pageId": "stowers-scholars",
@@ -2687,6 +2661,33 @@
       "detectedAt": "2027-01-01T12:38:26+09:00",
       "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
       "status": "check-failed"
+    },
+    {
+      "id": "watch-error-stowers-scholars-2027-01-02",
+      "pageId": "stowers-scholars",
+      "name": "Stowers Research Scholars",
+      "url": "https://www.stowers.org/gradschool/research-scholars",
+      "topics": [
+        "us-opportunity"
+      ],
+      "section": "opportunities",
+      "detectedAt": "2027-01-02T12:13:15+09:00",
+      "reason": "Page check failed: HTTPError: HTTP Error 403: Forbidden",
+      "status": "check-failed"
+    },
+    {
+      "id": "watch-janelia-visiting-2027-01-02",
+      "pageId": "janelia-visiting",
+      "name": "Janelia Visiting Scientists",
+      "url": "https://www.janelia.org/you-janelia/visiting-scientists",
+      "topics": [
+        "us-opportunity",
+        "single-molecule"
+      ],
+      "section": "opportunities",
+      "detectedAt": "2027-01-02T12:13:15+09:00",
+      "reason": "Visible page content hash changed; editorial review required.",
+      "status": "needs-review"
     }
   ]
 }

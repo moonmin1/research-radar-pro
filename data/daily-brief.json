@@ -1,16 +1,16 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:38:13+09:00",
-  "title": "Research Radar — 2027-01-01",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T12:13:09+09:00",
+  "title": "Research Radar — 2027-01-02",
   "itemIds": [
     "stowers-research-scholars",
     "stanford-biosciences-phd-2027",
     "janelia-visiting-scientist",
     "mit-biology-phd-2027",
     "caenorhabditis-elegans-form-sexually-dimorphic-germ-granules-during-me-f4403558",
-    "predictors-of-unexpected-hypo-response-to-controlled-ovarian-stimulati-5d1563de",
     "effects-of-growth-hormone-on-in-vitro-fertilization-embryo-transfer-ou-42dc540d",
-    "sequential-bottlenecks-in-bovine-embryo-production-with-sex-sorted-spe-b8071dc9"
+    "sequential-bottlenecks-in-bovine-embryo-production-with-sex-sorted-spe-b8071dc9",
+    "fine-tuning-injection-timing-trigger-to-icsi-imsi-intervals-and-embryo-ea85789e"
   ],
   "counts": {
     "total": 250,
